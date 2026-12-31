@@ -1,0 +1,26 @@
+# Sojourn Shepherd Guides
+
+**The road is open.** Sojourn Shepherd is a modern way to play TorilMUD, a fantasy realm told in words, on your Android phone or tablet. These guides take you from "What is this?" to your first night in the Realm.
+
+## Start here
+1. [What is a text adventure?](guides/what-is-a-text-adventure.md)
+2. [Your account and your first hero](guides/account-and-first-hero.md)
+3. [Your first hour](guides/first-hour.md)
+4. [Know your hero: Score, Attributes and Status](guides/know-your-hero.md)
+
+## When you need a hand
+- [Common questions](guides/common-questions.md)
+
+- [For testers](testers.md)
+- [Privacy policy](privacy.md)
+
+## Coming later
+- The play screen, button by button
+- The Shepherd Map
+- Party Night: playing with friends
+- Shepherd Desktop: moving on to a computer
+
+## About
+Sojourn Shepherd is an unofficial app by Mountain Notch Studios. It is not affiliated with or endorsed by TorilMUD or Wizards of the Coast.
+
+Text and pictures © 2026 Mountain Notch Studios.

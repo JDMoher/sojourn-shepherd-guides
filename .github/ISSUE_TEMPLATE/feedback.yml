@@ -1,0 +1,23 @@
+name: Tell us how it went
+description: Something you liked, something confusing, or something broken
+body:
+  - type: markdown
+    attributes:
+      value: Everyone can read this. Please leave out passwords, email addresses and other players' names.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of note is this?
+      options: [Something I liked, Something confused me, Something is broken, Something I missed]
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What were you trying to do, and what did you see?
+    validations: {required: true}
+  - type: input
+    id: device
+    attributes:
+      label: Your device and app version
+      placeholder: Galaxy S22, 1.0.0-beta.15
