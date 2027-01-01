@@ -1,0 +1,14 @@
+---
+layout: base
+---
+<div class="ridge" aria-hidden="true"></div>
+<div class="reading">
+  <aside>
+    <nav aria-label="Guides">
+      <p>Guides</p>
+      {% for g in site.data.guides %}<a href="{{ g.url | relative_url }}"{% if g.url == page.url %} aria-current="page"{% endif %}>{{ g.title }}</a>
+      {% endfor %}
+    </nav>
+  </aside>
+  <main id="main">{{ content }}</main>
+</div>

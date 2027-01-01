@@ -1,3 +1,12 @@
-title: Sojourn Shepherd Guides
+title: Sojourn Shepherd
 description: A modern way to play a classic fantasy realm told in words, on Android.
-theme: jekyll-theme-minimal
+url: https://sojournshepherd.mountainnotch.studio
+author: Mountain Notch Studios
+relative_links:
+  enabled: true
+  collections: false
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
+  - scope: {path: "README.md"}
+    values: {layout: home}

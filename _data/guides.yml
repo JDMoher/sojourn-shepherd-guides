@@ -1,0 +1,18 @@
+- title: What is a text adventure?
+  url: /guides/what-is-a-text-adventure.html
+  about: A fantasy novel that waits for your next move. Start here if this is all new.
+  path: true
+- title: Your account and your first hero
+  url: /guides/account-and-first-hero.html
+  about: Make a free account, then choose who you will be in the Realm.
+  path: true
+- title: Your first hour
+  url: /guides/first-hour.html
+  about: What to wear, where to go, when to rest, and how to leave safely.
+  path: true
+- title: Know your hero
+  url: /guides/know-your-hero.html
+  about: Score, Attributes and Status, explained in plain words.
+  path: true
+- title: Common questions
+  url: /guides/common-questions.html
