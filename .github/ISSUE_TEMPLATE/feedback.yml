@@ -5,6 +5,12 @@ body:
     attributes:
       value: Everyone can read this. Please leave out passwords, email addresses and other players' names.
   - type: dropdown
+    id: about
+    attributes:
+      label: What is it about?
+      options: [The app, This website, Shepherd Desktop]
+    validations: {required: true}
+  - type: dropdown
     id: kind
     attributes:
       label: What kind of note is this?
@@ -19,5 +25,5 @@ body:
   - type: input
     id: device
     attributes:
-      label: Your device and app version
-      placeholder: Galaxy S22, 1.0.0-beta.15
+      label: Your device, and the app version or browser
+      placeholder: Galaxy S22, 1.0.0-beta.15, or Windows, Chrome

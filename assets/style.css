@@ -97,3 +97,6 @@ th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:
 .how{max-width:760px;margin-top:20px}.how h2{font-size:32px;margin:1.5em 0 .5em}.how li::marker{color:var(--red);font-weight:600}
 @media(max-width:1000px){.atlas{grid-template-columns:minmax(0,1fr)}.sheet{height:min(520px,62vh);min-height:380px}.guide{border-left:0;border-top:2px solid var(--ink);height:auto;min-height:0}}
 @media(max-width:620px){.mapping{padding-inline:12px}#pick,.every{width:100%}}
+.screen{display:block;width:100%;height:auto;margin:1.4em 0 .6em}
+.reading .go{color:#fff}
+@media(max-width:620px){.nav a[href$="privacy.html"]{display:none}}

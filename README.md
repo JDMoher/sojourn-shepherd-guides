@@ -10,6 +10,7 @@
 
 ## Find your way
 - [Shepherd Map](map.md): explore every town, road and forest
+- [Shepherd Desktop](desktop.md): playing on a computer
 
 ## When you need a hand
 - [Common questions](guides/common-questions.md)
@@ -20,7 +21,6 @@
 ## Coming later
 - The play screen, button by button
 - Party Night: playing with friends
-- Shepherd Desktop: moving on to a computer
 
 ## About
 Sojourn Shepherd is an unofficial app by Mountain Notch Studios. It is not affiliated with or endorsed by TorilMUD or Wizards of the Coast.

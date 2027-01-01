@@ -29,3 +29,9 @@
   go: Open the map
   x: 1186
   y: 222
+- title: Shepherd Desktop
+  url: /desktop.html
+  about: The bigger table, for playing on a computer.
+  go: See Shepherd Desktop
+  x: 800
+  y: 238
