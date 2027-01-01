@@ -2,6 +2,10 @@
 # about: App, Website or Desktop. No internal notes, build numbers, names of testers, or security problems that are not fixed yet.
 - date: 2027-01-01
   about: Website
+  title: New guides, and a wizard to go with them
+  text: How to leave the Realm safely, how to meet other players, and clearer steps for your first hour. Our mascot, the Wizard, has moved in too.
+- date: 2027-01-01
+  about: Website
   title: The guide site is open
   text: Step-by-step guides for new players, the Shepherd Map with more than 300 places, and a first look at Shepherd Desktop.
 - date: 2026-12-28
