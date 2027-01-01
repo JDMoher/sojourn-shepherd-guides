@@ -1,0 +1,2 @@
+<ul class="play">{% for p in site.data.play %}<li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="{{ p.icon }}"/></svg><h3>{{ p.title }}</h3><span class="state">{{ p.state }}</span><p>{{ p.text }}</p><a href="{{ p.url | relative_url }}">{{ p.go }}</a></li>
+{% endfor %}</ul>

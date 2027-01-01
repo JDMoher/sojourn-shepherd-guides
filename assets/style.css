@@ -151,3 +151,26 @@ th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:
 /* The Wizard stands under the name on the inner pages. */
 .herald{overflow:hidden;position:absolute;left:var(--gut);bottom:0;z-index:1;width:104px;padding:0;border:0;background:none;cursor:pointer}.herald .wz{margin-bottom:-4px}
 @media(max-width:350px){.strip .brand{font-size:18px}}
+
+/* Where to play, and the moving phone on the home page */
+.show,.where{background:#fbfbee;padding:clamp(40px,5vw,64px) var(--gut)}.show h2,.where h2{font-size:clamp(32px,3.4vw,42px);margin-bottom:14px}
+.show{display:grid;grid-template-columns:minmax(0,1fr) min(330px,82vw);gap:clamp(30px,6vw,90px);align-items:center}
+.scenes{list-style:none;margin:22px 0;padding:0;max-width:600px}.scenes li{margin:0 0 8px}
+.scenes button{display:block;width:100%;text-align:left;font:inherit;color:inherit;line-height:1.4;background:none;border:0;border-left:5px solid #b9c79a;padding:10px 16px;cursor:pointer}
+.scenes button strong{display:block}.scenes button:hover{background:#eef3d8}.scenes button[aria-pressed=true]{border-color:var(--red);background:#eef3d8}
+.halt{min-height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:6px;background:var(--paper);color:var(--ink);font:600 17px Vollkorn,Georgia,serif;cursor:pointer}.halt[hidden]{display:none}
+.small{font-size:17px;color:#3c5550}
+.ph{display:block;width:100%;height:auto}.sc{opacity:0;transition:opacity .5s}.sc.on{opacity:1}.tap{fill:#fff;opacity:0;transform-box:fill-box;transform-origin:center}
+.ready .on .ln{animation:ln .35s var(--d) both}.ready .on .tap{animation:tp .8s var(--d) both}
+@keyframes ln{from{opacity:0;transform:translateY(8px)}}@keyframes tp{0%{opacity:0;transform:scale(1.5)}35%{opacity:.5;transform:scale(.8)}100%{opacity:0;transform:scale(1.3)}}
+.me{transform-box:fill-box}.ready .on .me.walk{animation:mw 1s 2s both}@keyframes mw{from{transform:translateY(37px)}}
+.hp.fight{fill:#d9534f}.well{opacity:0}.ready .on .hp.fight{animation:hl 7s linear both}@keyframes hl{0%{width:190px;fill:#3dbb74}17%{width:190px;fill:#3dbb74}20%,32%{width:130px;fill:#e0a13a}35%,55%{width:73px;fill:#d9534f}62%,100%{width:170px;fill:#3dbb74}}
+.ready .on .low{animation:lo 7s linear both}@keyframes lo{0%,34%{opacity:0}35%,57%{opacity:1}58%,100%{opacity:0}}.ready .on .well{animation:we 7s linear both}@keyframes we{0%,58%{opacity:0}59%,100%{opacity:1}}
+.ready .on .warn{animation:lo 7s linear both}
+.play{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.play li{margin:0;display:flex;flex-direction:column;align-items:flex-start;background:var(--paper);border:2px solid var(--ink);border-radius:10px;padding:18px}
+.play svg{width:46px;height:46px;fill:none;stroke:var(--red);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.play h3{font-size:25px;margin:8px 0 6px}.play p{margin:10px 0 12px}.play a{margin-top:auto;font-weight:600;min-height:44px;display:flex;align-items:center}
+.state{background:#dfe9bd;border-radius:5px;padding:1px 9px;font-size:16px}
+@media(max-width:1000px){.play{grid-template-columns:1fr 1fr}}@media(max-width:560px){.play{grid-template-columns:1fr}}
+@media(max-width:800px){.show{grid-template-columns:minmax(0,1fr)}.show .ph{max-width:300px;margin:auto}.show>:last-child{order:-1}}
+.reading .play{grid-template-columns:1fr 1fr;margin:1.4em 0}@media(max-width:560px){.reading .play{grid-template-columns:1fr}}
+.robes{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px 14px;text-align:center}.robes li{margin:0;line-height:1.35}.robes img{display:block;width:100%;height:auto}.robes strong{display:block;margin-top:4px}

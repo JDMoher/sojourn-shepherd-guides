@@ -5,7 +5,7 @@ permalink: /join.html
 
 # Play early, and help us shape it
 
-Sojourn Shepherd is a modern way to play TorilMUD, a fantasy realm told in words, on your Android phone or tablet. It is free, and it has no ads.
+Sojourn Shepherd is a modern way to play TorilMUD, a fantasy realm told in words, on your Android phone or tablet. It is free, and it has no ads. The test is for the Android app. [On a computer, a Steam Deck or a Steam Machine](#other-ways-to-play), you can start today.
 
 {% assign j = site.data.join %}{% if j.stage == "live" and j.install %}<p><a class="go" href="{{ j.install }}">Get it on Google Play</a></p>{% else %}{% if j.invite %}The test is open, and the group is small. Ask for a place, and we will write to you with your invitation.{% else %}Testing with players starts soon, and the first group is small. Ask for a place, and we will write to you when it begins.{% endif %}
 
@@ -28,6 +28,10 @@ You can read, and you can tap a button. We know, because you got this far. Beyon
 ## What you do
 
 Play, and tell us what you liked, what confused you and what you missed. [For testers](testers.md) has the details. You do not need to know the game.
+
+## Other ways to play
+
+{% include play.html %}
 
 ## Curious first?
 

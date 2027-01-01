@@ -7,7 +7,7 @@ layout: base
   <div class="over">
     <p class="brand">Sojourn Shepherd</p>
     <h1>Find your way in.</h1>
-    <p>A modern way to play TorilMUD, a fantasy realm told in words, on your Android phone or tablet.</p>
+    <p>A modern way to play TorilMUD, a fantasy realm told in words, on your phone, your computer or your TV.</p>
   </div>
   <div class="scroll" role="group" aria-label="A map of the guides">
     <div class="map" id="map">
@@ -23,6 +23,27 @@ layout: base
     <a class="go" href="{{ first.url | relative_url }}">Read this guide</a>
   </div>
   <button type="button" id="motion" hidden>Pause motion</button>
+</section>
+
+<section class="show">
+  <div>
+    <h2>See it in motion</h2>
+    <p>This is the play screen of the Android app. Tap what you want to do, and the Realm answers in words.</p>
+    <ul class="scenes">
+      <li><button type="button" aria-pressed="true"><strong>Walk</strong>Bright buttons show the ways out. The small map follows you.</button></li>
+      <li><button type="button" aria-pressed="false"><strong>Ask</strong>Talk to the people you meet. What they want goes into your notes.</button></li>
+      <li><button type="button" aria-pressed="false"><strong>Fight</strong>Your powers are buttons, and a warning comes before it is too late.</button></li>
+      <li><button type="button" aria-pressed="false"><strong>Rest</strong>Sit down at the inn and talk with friends. They are real people.</button></li>
+    </ul>
+    <button type="button" class="halt">Pause</button>
+    <p class="small">A drawing of the screen we are building, with a made-up town. The test version looks a little different today.</p>
+  </div>
+  <div>{% include phone.svg %}</div>
+</section>
+
+<section class="where" id="play">
+  <h2>Pick your seat</h2>
+  {% include play.html %}
 </section>
 
 <section class="band" id="guides">
@@ -46,3 +67,4 @@ layout: base
 </section>
 </main>
 <script src="{{ '/assets/map.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/phone.js' | relative_url }}" defer></script>

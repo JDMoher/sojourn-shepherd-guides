@@ -18,6 +18,7 @@ groups:
   - {title: Shepherd Map, url: "/map.html", text: "More than 300 places to walk through before you go there.", status: open}
   - {title: The app, url: "/join.html", text: "Play on an Android phone or tablet, and help us test it.", status: open}
   - {title: Shepherd Desktop, url: "/desktop.html", text: "For playing on a computer, as an add-on for Mudlet. An early version you can download.", status: open}
+  - {title: Sojourn Steam Shepherd, url: "/steam.html", text: "Shepherd Desktop on a Steam Deck or a Steam Machine, with button maps.", status: open}
 - name: Maps by players
   about: People have drawn this realm by hand for more than twenty years. These are the mapmakers we know of.
   items:

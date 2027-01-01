@@ -4,11 +4,13 @@
   - [All guides, "/#guides"]
   - [Shepherd Map, /map.html]
   - [Shepherd Desktop, /desktop.html]
+  - [Sojourn Steam Shepherd, /steam.html]
   - [Common questions, /guides/common-questions.html]
 - name: Community
   pages:
   - ["Game pages, maps and tools", /community.html]
   - [Meet other players, /guides/meet-other-players.html]
+  - [Meet the Wizard, /wizard.html]
   - [Updates, /updates.html]
   - [Roadmap, /roadmap.html]
 - name: Take part
