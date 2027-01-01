@@ -20,11 +20,13 @@ The game asks these questions, one at a time.
 | Class | How you play: stand in front, strike from the shadows, cast spells or heal |
 | Alignment | Your hero's beliefs. If you are not sure, the game itself recommends N for neutral |
 | Hometown | Where you settle. Only some races choose |
-| Ability scores | Your strengths. Press Enter and the game rolls them for you |
+| Ability scores | Your strengths. Press Enter and the game rolls them for you. Blaming the dice is a fine old tradition |
 | Name | A fantasy name that fits your race. The game can suggest names |
 
-**Naming rules:** no jokes, no real words, no famous people, and no names from books, films or television. The staff may ask you to change a name that breaks the rules.
+**Naming rules:** no jokes, no real words, no famous people, and no names from books, films or television. The staff may ask you to change a name that breaks the rules. Sir Lagsalot will have to sit this one out.
 
-**Playing with friends?** Agree on a side first. Good and evil races are said not to group together.
+**Playing with friends?** Choose the heroes you like. Good and evil races can group together, so your noble elf and your friend's troll can share an adventure. Who carries the snacks is between you.
+
+> **The towns still take sides.** Many do not welcome the other side, and may attack on sight. Before you visit a friend's hometown, ask whether your hero is welcome.
 
 **Next:** [Your first hour](first-hour.md)

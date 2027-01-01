@@ -5,7 +5,7 @@ permalink: /desktop.html
 
 # Shepherd Desktop
 
-The same Realm with more room around it. Shepherd Desktop puts pictures, maps and buttons around the game's text on your computer.
+The same Realm with more room around it, and a proper chair. Shepherd Desktop puts pictures, maps and buttons around the game's text on your computer.
 
 {% include screen.svg %}
 
