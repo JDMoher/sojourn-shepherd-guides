@@ -1,0 +1,1 @@
+{% comment %}The Wizard under the name, on every page that does not already show one.{% endcomment %}{% unless content contains 'class="wizard"' %}<button type="button" class="herald" aria-pressed="false" aria-label="Pause the wizard" onclick="var s=this.classList.toggle('paused');this.setAttribute('aria-pressed',s)">{% include wizard.svg %}</button>{% endunless %}
