@@ -2,54 +2,42 @@
 layout: base
 ---
 <main id="main">
-<section class="hero">
-  <img class="scene" src="{{ '/assets/scene.svg' | relative_url }}" alt="A shepherd with a glowing crook stands on a road that leads to a mountain pass at dawn.">
-  <div class="words">
-    <h1>The road is open.</h1>
-    <p>Sojourn Shepherd is a modern way to play TorilMUD, a fantasy realm told in words, on your Android phone or tablet.</p>
-    <a class="button" href="{{ '/guides/what-is-a-text-adventure.html' | relative_url }}">Start the first guide</a>
-    <p class="note">Not on Google Play yet. We are testing it first.</p>
+<section class="sea">
+  {% include nav.html %}
+  <div class="over">
+    <p class="brand">Sojourn Shepherd</p>
+    <h1>Find your way in.</h1>
+    <p>A modern way to play TorilMUD, a fantasy realm told in words, on your Android phone or tablet.</p>
   </div>
+  <div class="scroll" role="group" aria-label="A map of the guides">
+    <div class="map" id="map">
+      {% include map.svg %}
+      {% for g in site.data.guides %}{% if g.x %}<button type="button" class="pin" style="left:{{ g.x | times: 100.0 | divided_by: 1360 }}%;top:{{ g.y | times: 100.0 | divided_by: 760 }}%" data-title="{{ g.title | escape }}" data-about="{{ g.about | escape }}" data-url="{{ g.url | relative_url }}">{{ g.pin | default: g.title }}</button>
+      {% endif %}{% endfor %}{% for s in site.data.soon %}<span class="soon" style="left:{{ s.x | times: 100.0 | divided_by: 1360 }}%;top:{{ s.y | times: 100.0 | divided_by: 760 }}%">{{ s.name }}</span>
+      {% endfor %}
+    </div>
+  </div>
+  {% assign first = site.data.guides.first %}<div class="card" id="card">
+    <h2>{{ first.title }}</h2>
+    <p>{{ first.about }}</p>
+    <a class="go" href="{{ first.url | relative_url }}">Read this guide</a>
+  </div>
+  <button type="button" id="motion" hidden>Pause motion</button>
 </section>
 
-<section class="band path" id="guides">
-  <h2>From “What is this?” to your first night in the Realm</h2>
-  <ol>
-    {% for g in site.data.guides %}{% if g.path %}<li><a href="{{ g.url | relative_url }}"><h3>{{ g.title }}</h3><p>{{ g.about }}</p></a></li>
-    {% endif %}{% endfor %}
-  </ol>
-</section>
-
-<section class="band moment">
+<section class="band" id="guides">
   <div>
     <h2>You read, you choose, the Realm answers</h2>
-    <p>The game tells you where you are and which ways lead out. You decide what to do. In Sojourn Shepherd, most choices are buttons, and you can always type as well.</p>
-    <p>It is live, too. Other people are in the same realm at the same time, and you can talk, travel and fight beside them.</p>
-  </div>
-  <figure>
-    <div class="tale">
-      <p class="place">A bend in the forest road</p>
-      <p>Lantern light moves between the trees to the north. Somewhere ahead, a bell rings twice and stops.</p>
-      <p class="choice"><span>Look closer</span><span>Go north</span><span>Call out</span></p>
-    </div>
-    <figcaption>An example we wrote, not a picture of the app.</figcaption>
-  </figure>
-</section>
-
-<section class="band help">
-  <div>
-    <h2>When you need a hand</h2>
-    <p><a href="{{ '/guides/common-questions.html' | relative_url }}">Common questions</a> answers what new players ask most: money, idle time, and playing with friends.</p>
-    <p><a href="{{ '/testers.html' | relative_url }}">For testers</a> says what we ask of you, and how to tell us what you think.</p>
+    <p>The game tells you where you are and which ways lead out. Most choices are buttons, and you can always type. Other people are in the same realm at the same time.</p>
+    <p>The places under mist are coming later. The app is not on Google Play yet, because we are testing it first.</p>
   </div>
   <div>
-    <h2>Coming later</h2>
-    <ul>
-      <li>The play screen, button by button</li>
-      <li>The Shepherd Map</li>
-      <li>Party Night: playing with friends</li>
-      <li>Shepherd Desktop: moving on to a computer</li>
-    </ul>
+    <h2>All guides</h2>
+    <ol class="route">
+      {% for g in site.data.guides %}<li><a href="{{ g.url | relative_url }}">{{ g.title }}</a><span>{{ g.about }}</span></li>
+      {% endfor %}
+    </ol>
   </div>
 </section>
 </main>
+<script src="{{ '/assets/map.js' | relative_url }}" defer></script>

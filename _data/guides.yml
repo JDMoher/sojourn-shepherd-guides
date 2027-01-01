@@ -1,18 +1,25 @@
+# The guides, in order. A guide with a place (x, y on the map, in its own units) is a stop on the home page's map.
 - title: What is a text adventure?
   url: /guides/what-is-a-text-adventure.html
-  about: A fantasy novel that waits for your next move. Start here if this is all new.
-  path: true
+  about: A fantasy novel that waits for your next move.
+  x: 568
+  y: 622
 - title: Your account and your first hero
+  pin: Account and first hero
   url: /guides/account-and-first-hero.html
-  about: Make a free account, then choose who you will be in the Realm.
-  path: true
+  about: Make a free account, then choose who you will be.
+  x: 690
+  y: 446
 - title: Your first hour
   url: /guides/first-hour.html
-  about: What to wear, where to go, when to rest, and how to leave safely.
-  path: true
+  about: What to wear, where to go, and how to leave safely.
+  x: 905
+  y: 578
 - title: Know your hero
   url: /guides/know-your-hero.html
-  about: Score, Attributes and Status, explained in plain words.
-  path: true
+  about: Score, Attributes and Status in plain words.
+  x: 1100
+  y: 382
 - title: Common questions
   url: /guides/common-questions.html
+  about: Money, idle time, and playing with friends.

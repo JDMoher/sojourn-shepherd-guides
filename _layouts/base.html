@@ -7,7 +7,7 @@
 <title>{{ name | escape }}</title>
 <meta name="description" content="{{ site.description | escape }}">
 <meta name="author" content="{{ site.author }}">
-<meta name="theme-color" content="#0c1724">
+<meta name="theme-color" content="#0d5c69">
 <meta property="og:site_name" content="{{ site.title }}">
 <meta property="og:title" content="{{ name | escape }}">
 <meta property="og:description" content="{{ site.description | escape }}">
@@ -18,19 +18,12 @@
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="icon" href="{{ '/assets/icon.png' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+<script>try { if (localStorage.getItem('still') === '1') document.documentElement.classList.add('still'); } catch (e) {}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the text</a>
-<header class="top">
-  <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/icon.png' | relative_url }}" alt="" width="44" height="44">Sojourn Shepherd</a>
-  <nav aria-label="Main">
-    <a href="{{ '/#guides' | relative_url }}">Guides</a>
-    <a href="{{ '/testers.html' | relative_url }}">Testers</a>
-    <a href="{{ '/privacy.html' | relative_url }}">Privacy</a>
-  </nav>
-</header>
 {{ content }}
-<footer>
+<footer class="foot">
   <div>
     <p class="studio">Mountain Notch Studios</p>
     <p>Sojourn Shepherd is an unofficial app by Mountain Notch Studios. It is not affiliated with or endorsed by TorilMUD or Wizards of the Coast.</p>

@@ -1,14 +1,19 @@
 ---
 layout: base
 ---
-<div class="ridge" aria-hidden="true"></div>
+<header class="sea strip">
+  <a class="brand" href="{{ '/' | relative_url }}">Sojourn Shepherd</a>
+  {% include nav.html %}
+  {% include shore.svg %}
+</header>
 <div class="reading">
+  <main id="main">{{ content }}</main>
   <aside>
     <nav aria-label="Guides">
       <p>Guides</p>
-      {% for g in site.data.guides %}<a href="{{ g.url | relative_url }}"{% if g.url == page.url %} aria-current="page"{% endif %}>{{ g.title }}</a>
-      {% endfor %}
+      <ol>
+      {% for g in site.data.guides %}<li><a href="{{ g.url | relative_url }}"{% if g.url == page.url %} aria-current="page"{% endif %}>{{ g.title }}</a></li>
+      {% endfor %}</ol>
     </nav>
   </aside>
-  <main id="main">{{ content }}</main>
 </div>
