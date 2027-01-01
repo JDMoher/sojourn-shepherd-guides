@@ -1,4 +1,4 @@
-# Know your hero: Score, Attributes and Status
+# Know your hero
 
 Three commands tell you about your hero. Each answers a different question.
 
@@ -13,7 +13,13 @@ Three commands tell you about your hero. Each answers a different question.
 - **After changing gear:** `attributes`, to see what it changed.
 - **When a spell may have worn off:** `status`.
 
+## Health and moves
+- **Health** is how much more you can take. At zero, the story takes a sad turn.
+- **Moves** are your energy for walking. When they run out, sit down and `rest`.
+
+Both come back by themselves. Resting is faster than standing, and sleeping is faster still. Here, a nap is a strategy.
+
 ## Words, not numbers
-The game describes your abilities in words, such as *average*, *mighty* or *perfect*. You do not need to learn the numbers behind them to play well.
+The game describes your abilities in words, such as *average*, *mighty* or *perfect*. You do not need to learn the numbers behind them to play well. If yours says *average*, remember that plenty of heroes have managed with less.
 
 **Back to:** [All guides](../README.md)

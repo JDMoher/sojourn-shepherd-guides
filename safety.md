@@ -29,7 +29,7 @@ Please give us time to fix it before you tell others. This is what we do:
 
 - **Use a password that you use nowhere else.** The game's connection is not encrypted.
 - **Never share your password.** We will never ask for it.
-- **Do not use your real name** as an account or hero name. Other players can see both.
+- **Choose your account name with care.** Other players can see it. Use your real name only if you are comfortable with that.
 
 ## When another player bothers you
 

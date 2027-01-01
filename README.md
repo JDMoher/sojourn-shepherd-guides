@@ -6,7 +6,9 @@
 1. [What is a text adventure?](guides/what-is-a-text-adventure.md)
 2. [Your account and your first hero](guides/account-and-first-hero.md)
 3. [Your first hour](guides/first-hour.md)
-4. [Know your hero: Score, Attributes and Status](guides/know-your-hero.md)
+4. [Leave the Realm safely](guides/leave-safely.md)
+5. [Meet other players](guides/meet-other-players.md)
+6. [Know your hero](guides/know-your-hero.md)
 
 ## Find your way
 - [Shepherd Map](map.md): explore every town, road and forest

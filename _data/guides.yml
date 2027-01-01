@@ -12,9 +12,15 @@
   y: 446
 - title: Your first hour
   url: /guides/first-hour.html
-  about: What to wear, where to go, and how to leave safely.
+  about: Where to go, what to read, and your first fight.
   x: 905
   y: 578
+- title: Leave the Realm safely
+  url: /guides/leave-safely.html
+  about: Rent, camp, and what happens when you lose your connection.
+- title: Meet other players
+  url: /guides/meet-other-players.html
+  about: Who hears you, and how to play as a group.
 - title: Know your hero
   url: /guides/know-your-hero.html
   about: Score, Attributes and Status in plain words.
@@ -22,7 +28,7 @@
   y: 382
 - title: Common questions
   url: /guides/common-questions.html
-  about: Money, idle time, and playing with friends.
+  about: Names, money, lost connections and friends.
 - title: Shepherd Map
   url: /map.html
   about: Explore every town, road and forest, and find your way.
