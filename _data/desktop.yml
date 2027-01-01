@@ -1,7 +1,7 @@
 # The Shepherd Desktop page.
 # To open the download: put the version and the file's address here. The page then shows the button.
-version: 12.4.1
-download: /downloads/ShepherdDesktop-12.4.1.mpackage
+version: 12.5.0
+download: /downloads/ShepherdDesktop-12.5.0.mpackage
 # Guides in order. A guide with a url becomes a link, the others show as being written.
 guides:
   - {title: Set it up, url: /guides/set-up-shepherd-desktop.html, about: "Install Mudlet, add Shepherd Desktop, and go through the first setup."}

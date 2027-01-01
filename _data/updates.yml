@@ -2,6 +2,10 @@
 # about: App, Website or Desktop. No internal notes, build numbers, names of testers, or security problems that are not fixed yet.
 - date: 2027-01-01
   about: Desktop
+  title: The Wizard moves into Shepherd Desktop
+  text: Version 12.5.0 is ready to download. The Wizard walks you through setup, and you can put his picture on your action buttons.
+- date: 2027-01-01
+  about: Desktop
   title: Sojourn Steam Shepherd, for Steam Deck and Steam Machine
   text: Two guides take you from an empty machine to your first walk, with a job for every button on the Deck and the Steam Controller.
 - date: 2027-01-01
