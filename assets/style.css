@@ -123,3 +123,7 @@ th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:
 .wz-sway{animation:wzy 5s ease-in-out infinite}@keyframes wzy{50%{transform:rotate(1.6deg)}}
 .paused *{animation-play-state:paused!important}
 @media(prefers-reduced-motion:reduce){.wz *{animation:none!important}}
+
+/* The community page */
+.links{list-style:none;padding:0;margin:0}.links li{margin:0;padding:14px 0;border-bottom:1px solid #b9c79a}.links p{margin:0}.links a{font-weight:600}
+.links .by{font-size:17px;color:#3c5550}.is{display:inline-block;margin-left:8px;padding:1px 10px;border-radius:99px;font-size:15px;background:#dfe9bd}.is.account{background:#d3e8ea}.is.warning,.is.unknown{background:#fbe5a8}.is.gone{background:#f2cfc6}

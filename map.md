@@ -40,4 +40,6 @@ Type a direction or only its first letter: `n`, `e`, `s`, `w`, `u` for up and `d
 
 ## Credits
 
-The map data is from [NyyLIB](https://github.com/Nyyrazzilyss/NyyLIB) by Nyyr and contributors, used and changed under the [GNU General Public License, version 2]({{ '/assets/maps/LICENSE.txt' | relative_url }}). What we changed, and how to use the files yourself, is in the [notes]({{ '/assets/maps/README.txt' | relative_url }}).
+Players have mapped this realm for more than twenty years. Our thanks go to Cherzra, Yarash, Todrael, Lilithelle, the Shadows of Imphras, Kegor, Rew, Pinky, jau, Nolumakil and everyone whose name we do not know. [Their maps](community.md#maps-by-players) are worth a visit.
+
+The map data on this page is from [NyyLIB](https://github.com/Nyyrazzilyss/NyyLIB) by Nyyr and contributors, used and changed under the [GNU General Public License, version 2]({{ '/assets/maps/LICENSE.txt' | relative_url }}). What we changed, and how to use the files yourself, is in the [notes]({{ '/assets/maps/README.txt' | relative_url }}).

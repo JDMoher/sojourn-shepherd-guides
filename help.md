@@ -25,6 +25,8 @@ Choose what fits. We are a small studio and read every message. An answer can ta
 - **With the app:** write to [{{ site.email }}](mailto:{{ site.email }}?subject=I%20need%20help).
 - **While you play:** `tell @Sojournshepherd` and your message reaches us when we are in the game. If nobody answers, send an email.
 
+**Looking for more?** [The community](community.md) lists the game's own pages, maps and tools.
+
 We are not the game's staff. For your game account or another player, type `support` and your message in the game.
 
 ## I found a security problem
