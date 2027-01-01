@@ -14,6 +14,6 @@ Three commands tell you about your hero. Each answers a different question.
 - **When a spell may have worn off:** `status`.
 
 ## Words, not numbers
-The game describes your abilities in words, such as *average*, *mighty* or *perfect*. You do not need to learn the numbers behind them to play well.
+The game describes your abilities in words, such as *average*, *mighty* or *perfect*. You do not need to learn the numbers behind them to play well. If yours says *average*, remember that plenty of heroes have managed with less.
 
 **Back to:** [All guides](../README.md)

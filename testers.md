@@ -21,4 +21,4 @@ Look around as if you had never heard of the game, on your phone or a computer. 
 - **What did you look for** and not find?
 
 ## Your first evening
-Start with [Your account and your first hero](guides/account-and-first-hero.md). The place where you get stuck is the most useful thing you can tell us.
+Start with [Your account and your first hero](guides/account-and-first-hero.md). The place where you get stuck is the most useful thing you can tell us. Getting lost counts as research.

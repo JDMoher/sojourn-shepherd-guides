@@ -22,6 +22,8 @@ The button opens your email. If it does not, write to **{{ site.email }}** and t
 
 ## What you need
 
+You can read, and you can tap a button. We know, because you got this far. Beyond that:
+
 - An Android phone or tablet. There is no iPhone version.
 - The Google account you use on it.
 - About 30 days with the app installed, and ten minutes of play a week.
