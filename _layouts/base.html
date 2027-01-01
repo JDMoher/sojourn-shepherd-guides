@@ -29,10 +29,8 @@
     <p>Sojourn Shepherd is an unofficial app by Mountain Notch Studios. It is not affiliated with or endorsed by TorilMUD or Wizards of the Coast.</p>
     <p>Text and pictures © 2026 Mountain Notch Studios.{% if page.layout == 'map' %} Map data by NyyLIB, see Credits.{% endif %}</p>
   </div>
-  <nav aria-label="More">
-    {% assign links = "Updates:/updates.html,Roadmap:/roadmap.html,Help and feedback:/help.html,Safety and support:/safety.html,Common questions:/guides/common-questions.html,The community:/community.html,Become a tester:/join.html,For testers:/testers.html,Privacy policy:/privacy.html" | split: "," %}{% for l in links %}{% assign p = l | split: ":" %}<a href="{{ p[1] | relative_url }}">{{ p[0] }}</a>
-    {% endfor %}
-  </nav>
+  <nav aria-label="All pages">{% include menu.html %}</nav>
 </footer>
+<script>(() => { const m = document.querySelector('.menu'); addEventListener('click', (e) => { if (m.open && (!m.contains(e.target) || e.target.closest('a'))) m.open = false; }); addEventListener('keydown', (e) => { if (e.key === 'Escape' && m.open) { m.open = false; m.firstElementChild.focus(); } }); })();</script>
 </body>
 </html>

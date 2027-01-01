@@ -11,6 +11,7 @@
   const less = matchMedia('(prefers-reduced-motion: reduce)');
   const C = 40; // size of one square at zoom 1
   const loaded = {};
+  const wizard = new Image(); wizard.onload = () => { if (zone) ask(); }; wizard.src = base.replace(/maps$/, 'wizard.svg');
   let now, zone, rooms = [], ways = [], labels = [], level = 0, here = 0, goal = -1, path = [], view = { x: 0, y: 0, k: 1 }, W = 0, H = 0, glide = 0, asked = 0;
 
   const names = new Map([...pick.options].map((o) => [+o.value, o.dataset.name || o.textContent]));
@@ -47,6 +48,7 @@
   };
 
   const draw = () => {
+    if (!zone) { asked = 0; return; }
     asked = 0;
     const dpr = Math.min(2, devicePixelRatio || 1);
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
@@ -96,11 +98,11 @@
     }
     const spot = (i, c) => { if (i < 0 || rooms[i][3] !== level) return; ctx.lineWidth = Math.max(4, 3 / k); ctx.strokeStyle = '#fffdf0'; ctx.beginPath(); ctx.arc(px(i), py(i), 21, 0, 7); ctx.stroke(); ctx.lineWidth = Math.max(3, 2 / k); ctx.strokeStyle = c; ctx.beginPath(); ctx.arc(px(i), py(i), 24, 0, 7); ctx.stroke(); };
     spot(goal, '#a5321f');
-    if (rooms[here][3] === level) { // the traveler
+    if (rooms[here][3] === level) { // the Wizard
       const s = Math.max(1, 0.75 / k); ctx.save(); ctx.translate(px(here), py(here) + 4); ctx.scale(s, s);
-      ctx.strokeStyle = '#fffdf0'; ctx.lineWidth = 3; ctx.fillStyle = '#a5321f';
-      ctx.beginPath(); ctx.moveTo(0, -24); ctx.quadraticCurveTo(-11, -18, -12, 7); ctx.quadraticCurveTo(0, 12, 12, 7); ctx.quadraticCurveTo(11, -18, 0, -24); ctx.stroke(); ctx.fill();
-      ctx.fillStyle = '#5a130c'; ctx.beginPath(); ctx.arc(0, -19, 7, 0, 7); ctx.fill(); ctx.restore();
+      ctx.fillStyle = 'rgba(23,53,47,.35)'; ctx.beginPath(); ctx.ellipse(0, 12, 17, 5, 0, 0, 7); ctx.fill();
+      if (wizard.complete && wizard.naturalWidth) ctx.drawImage(wizard, -21, -38, 42, 50);
+      ctx.restore();
     }
 
     // words, always the same size on the screen, never on top of each other
@@ -150,7 +152,7 @@
     at.replaceChildren(...all.map((z) => new Option(z === 0 ? 'Main level' : z > 0 ? `Up ${z}` : `Down ${-z}`, z, false, z === level)));
   };
 
-  const leaves = (i, d) => zone.out.find((o) => o[0] === i && o[1] === d);
+  const leaves = (i, d) => zone && zone.out.find((o) => o[0] === i && o[1] === d);
 
   const say = () => {
     const r = rooms[here];

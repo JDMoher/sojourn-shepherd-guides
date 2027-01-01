@@ -1,7 +1,4 @@
 <nav class="nav" aria-label="Main">
-  <a href="{{ '/#guides' | relative_url }}">Guides</a>
-  <a href="{{ '/map.html' | relative_url }}">Map</a>
-  <a href="{{ '/desktop.html' | relative_url }}">Desktop</a>
-  <a href="{{ '/help.html' | relative_url }}">Help</a>
-  <a class="join" href="{{ '/join.html' | relative_url }}">Join</a>
+  {% assign top = "Guides:/#guides,Map:/map.html,Desktop:/desktop.html,Community:/community.html,Help:/help.html,Join:/join.html" | split: "," %}{% for t in top %}{% assign p = t | split: ":" %}<a{% if p[0] == "Join" %} class="join"{% endif %} href="{{ p[1] | relative_url }}"{% if p[1] == page.url %} aria-current="page"{% endif %}>{{ p[0] }}</a>
+  {% endfor %}<details class="menu"><summary>Menu</summary><div>{% include menu.html %}</div></details>
 </nav>
