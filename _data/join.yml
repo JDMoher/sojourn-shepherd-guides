@@ -1,7 +1,8 @@
-# The Join page, where the QR code leads. Change `stage` when things change. The code and the address stay the same.
-# ask: people write to ask for a place.
-# test: fill in `group` (the testers' Google Group) and `install` (the link from Play Console).
-# live: fill in `install` with the address in the store.
+# The Join and Install pages. Their addresses and QR codes never change, so edit only this file.
+# stage: ask  = people write to ask for a place, also while the test runs.
+#        live = the app is in the store for everyone. Fill in `install`.
+# invite:  the testers' link from Play Console (Testers tab, "Copy link"). Empty = the Install page says the test is not open yet.
+# install: the app's address in Google Play.
 stage: ask
-group:
-install:
+invite:
+install: https://play.google.com/store/apps/details?id=com.mountainnotch.sojournshepherd
