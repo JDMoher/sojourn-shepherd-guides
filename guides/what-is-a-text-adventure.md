@@ -1,5 +1,7 @@
 # What is a text adventure?
 
+{% include wizard.html says="“Turn me off and on again? I have been on since 1993.”" %}
+
 Imagine a fantasy novel that waits for your next move. The game describes a place, you decide what to do, and the story answers. There are no graphics, because your imagination draws them. It has an unlimited budget.
 
 It is also **live**. Other people are in the same realm at the same time. You can talk to them, travel with them and fight beside them.
