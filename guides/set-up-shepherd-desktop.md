@@ -1,6 +1,6 @@
 # Set up Shepherd Desktop
 
-About ten minutes, and most of that is waiting for Mudlet. You need a computer and a free TorilMUD account. No account yet? [Make one first](account-and-first-hero.md).
+About ten minutes, and most of that is waiting for Mudlet. You need a computer and a free TorilMUD account. No account yet? [Make one first](account-and-first-hero.md). Playing on a Steam Deck? It has [its own guide](steam-deck.md).
 
 > **This is an early version.** We tested it in Mudlet 5.1.2 on Linux, with a practice town of our own. On Windows, on a Mac and in long evenings of real play, you may be the one who finds the loose floorboard. [Tell us](../help.md) when you do.
 

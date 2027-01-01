@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" font-family="Georgia,serif" role="img" aria-label="Button map">
+<path d="M60 92V44q0-14 14-14h112q14 0 14 14v48z" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/><text x="130" y="48" font-size="15" fill="#d9a441" font-weight="700" text-anchor="middle">L2</text><text x="130" y="69" font-size="18" fill="#fff3d6" font-weight="700" text-anchor="middle">Right-click</text>
+<path d="M200 92V44q0-14 14-14h112q14 0 14 14v48z" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/><text x="270" y="48" font-size="15" fill="#d9a441" font-weight="700" text-anchor="middle">L1</text><text x="270" y="69" font-size="18" fill="#fff3d6" font-weight="700" text-anchor="middle">F5</text>
+<path d="M660 92V44q0-14 14-14h112q14 0 14 14v48z" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/><text x="730" y="48" font-size="15" fill="#d9a441" font-weight="700" text-anchor="middle">R1</text><text x="730" y="69" font-size="18" fill="#fff3d6" font-weight="700" text-anchor="middle">F6</text>
+<path d="M800 92V44q0-14 14-14h112q14 0 14 14v48z" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/><text x="870" y="48" font-size="15" fill="#d9a441" font-weight="700" text-anchor="middle">R2</text><text x="870" y="69" font-size="18" fill="#fff3d6" font-weight="700" text-anchor="middle">Click</text>
+<rect x="20" y="80" width="960" height="290" rx="70" fill="#241a12" stroke="#8a6a35" stroke-width="3"/>
+<rect x="290" y="108" width="420" height="234" rx="10" fill="#0f1a24" stroke="#8a6a35" stroke-width="2"/>
+<text x="500" y="150" font-size="24" fill="#d9a441" font-weight="700" text-anchor="middle">Shepherd Desktop</text>
+<text x="500" y="186" font-size="17" fill="#fff3d6" font-weight="400" text-anchor="middle">A B X Y, L1 R1 and the four back</text><text x="500" y="209" font-size="17" fill="#fff3d6" font-weight="400" text-anchor="middle">buttons are your ten actions.</text>
+<rect x="312" y="232" width="34" height="34" rx="5" fill="#3a2b1c" stroke="#d9a441"/><text x="329" y="255" font-size="14" fill="#fff3d6" font-weight="700" text-anchor="middle">F1</text>
+<text x="329" y="286" font-size="14" fill="#d9a441" font-weight="700" text-anchor="middle">A</text>
+<rect x="350" y="232" width="34" height="34" rx="5" fill="#3a2b1c" stroke="#d9a441"/><text x="367" y="255" font-size="14" fill="#fff3d6" font-weight="700" text-anchor="middle">F2</text>
+<text x="367" y="286" font-size="14" fill="#d9a441" font-weight="700" text-anchor="middle">B</text>
+<rect x="388" y="232" width="34" height="34" rx="5" fill="#3a2b1c" stroke="#d9a441"/><text x="405" y="255" font-size="14" fill="#fff3d6" font-weight="700" text-anchor="middle">F3</text>
+<text x="405" y="286" font-size="14" fill="#d9a441" font-weight="700" text-anchor="middle">X</text>
+<rect x="426" y="232" width="34" height="34" rx="5" fill="#3a2b1c" stroke="#d9a441"/><text x="443" y="255" font-size="14" fill="#fff3d6" font-weight="700" text-anchor="middle">F4</text>
+<text x="443" y="286" font-size="14" fill="#d9a441" font-weight="700" text-anchor="middle">Y</text>
+<rect x="464" y="232" width="34" height="34" rx="5" fill="#3a2b1c" stroke="#d9a441"/><text x="481" y="255" font-size="14" fill="#fff3d6" font-weight="700" text-anchor="middle">F5</text>
+<text x="481" y="286" font-size="14" fill="#d9a441" font-weight="700" text-anchor="middle">L1</text>
+<rect x="502" y="232" width="34" height="34" rx="5" fill="#3a2b1c" stroke="#d9a441"/><text x="519" y="255" font-size="14" fill="#fff3d6" font-weight="700" text-anchor="middle">F6</text>
+<text x="519" y="286" font-size="14" fill="#d9a441" font-weight="700" text-anchor="middle">R1</text>
+<rect x="540" y="232" width="34" height="34" rx="5" fill="#3a2b1c" stroke="#d9a441"/><text x="557" y="255" font-size="14" fill="#fff3d6" font-weight="700" text-anchor="middle">F7</text>
+<text x="557" y="286" font-size="14" fill="#d9a441" font-weight="700" text-anchor="middle">L4</text>
+<rect x="578" y="232" width="34" height="34" rx="5" fill="#3a2b1c" stroke="#d9a441"/><text x="595" y="255" font-size="14" fill="#fff3d6" font-weight="700" text-anchor="middle">F8</text>
+<text x="595" y="286" font-size="14" fill="#d9a441" font-weight="700" text-anchor="middle">R4</text>
+<rect x="616" y="232" width="34" height="34" rx="5" fill="#3a2b1c" stroke="#d9a441"/><text x="633" y="255" font-size="14" fill="#fff3d6" font-weight="700" text-anchor="middle">F9</text>
+<text x="633" y="286" font-size="14" fill="#d9a441" font-weight="700" text-anchor="middle">L5</text>
+<rect x="654" y="232" width="34" height="34" rx="5" fill="#3a2b1c" stroke="#d9a441"/><text x="671" y="255" font-size="14" fill="#fff3d6" font-weight="700" text-anchor="middle">F10</text>
+<text x="671" y="286" font-size="14" fill="#d9a441" font-weight="700" text-anchor="middle">R5</text>
+<text x="500" y="324" font-size="16" fill="#fff3d6" font-weight="400" text-anchor="middle">View: close a window  ·  Menu: Enter</text>
+<path d="M79 110h34v33h33v34h-33v33h-34v-33h-33v-34h33z" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/>
+<text x="96" y="133" font-size="18" fill="#fff3d6" font-weight="700" text-anchor="middle">N</text>
+<text x="96" y="199" font-size="18" fill="#fff3d6" font-weight="700" text-anchor="middle">S</text>
+<text x="63" y="166" font-size="18" fill="#fff3d6" font-weight="700" text-anchor="middle">W</text>
+<text x="129" y="166" font-size="18" fill="#fff3d6" font-weight="700" text-anchor="middle">E</text>
+<circle cx="217" cy="172" r="52" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/><text x="215" y="142" font-size="15" fill="#fff3d6" font-weight="700" text-anchor="middle">Up</text><text x="215" y="212" font-size="15" fill="#fff3d6" font-weight="700" text-anchor="middle">Down</text><text x="190" y="177" font-size="13" fill="#fff3d6" font-weight="700" text-anchor="middle">Back</text><text x="242" y="177" font-size="13" fill="#fff3d6" font-weight="700" text-anchor="middle">Look</text>
+<circle cx="776" cy="172" r="46" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/><text x="776" y="168" font-size="14" fill="#fff3d6" font-weight="400" text-anchor="middle">Press:</text><text x="776" y="188" font-size="17" fill="#fff3d6" font-weight="700" text-anchor="middle">Stop</text>
+<circle cx="896" cy="126" r="20" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/><text x="896" y="124" font-size="12" fill="#d9a441" font-weight="700" text-anchor="middle">Y</text><text x="896" y="139" font-size="14" fill="#fff3d6" font-weight="700" text-anchor="middle">F4</text>
+<circle cx="896" cy="194" r="20" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/><text x="896" y="192" font-size="12" fill="#d9a441" font-weight="700" text-anchor="middle">A</text><text x="896" y="207" font-size="14" fill="#fff3d6" font-weight="700" text-anchor="middle">F1</text>
+<circle cx="862" cy="160" r="20" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/><text x="862" y="158" font-size="12" fill="#d9a441" font-weight="700" text-anchor="middle">X</text><text x="862" y="173" font-size="14" fill="#fff3d6" font-weight="700" text-anchor="middle">F3</text>
+<circle cx="930" cy="160" r="20" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/><text x="930" y="158" font-size="12" fill="#d9a441" font-weight="700" text-anchor="middle">B</text><text x="930" y="173" font-size="14" fill="#fff3d6" font-weight="700" text-anchor="middle">F2</text>
+<rect x="172" y="242" width="86" height="86" rx="12" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/><text x="215" y="281" font-size="16" fill="#fff3d6" font-weight="700" text-anchor="middle">Ring of</text><text x="215" y="302" font-size="16" fill="#fff3d6" font-weight="700" text-anchor="middle">your own</text>
+<rect x="742" y="242" width="86" height="86" rx="12" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/><text x="785" y="281" font-size="16" fill="#fff3d6" font-weight="700" text-anchor="middle">Mouse</text><text x="776" y="302" font-size="16" fill="#fff3d6" font-weight="700" text-anchor="middle">pointer</text>
+<rect x="110" y="392" width="120" height="46" rx="12" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/><text x="148" y="422" font-size="17" fill="#d9a441" font-weight="700" text-anchor="middle">L4</text><text x="190" y="422" font-size="18" fill="#fff3d6" font-weight="700" text-anchor="middle">F7</text>
+<rect x="240" y="392" width="120" height="46" rx="12" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/><text x="278" y="422" font-size="17" fill="#d9a441" font-weight="700" text-anchor="middle">L5</text><text x="320" y="422" font-size="18" fill="#fff3d6" font-weight="700" text-anchor="middle">F9</text>
+<rect x="640" y="392" width="120" height="46" rx="12" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/><text x="678" y="422" font-size="17" fill="#d9a441" font-weight="700" text-anchor="middle">R5</text><text x="720" y="422" font-size="18" fill="#fff3d6" font-weight="700" text-anchor="middle">F10</text>
+<rect x="770" y="392" width="120" height="46" rx="12" fill="#3a2b1c" stroke="#d9a441" stroke-width="2"/><text x="808" y="422" font-size="17" fill="#d9a441" font-weight="700" text-anchor="middle">R4</text><text x="850" y="422" font-size="18" fill="#fff3d6" font-weight="700" text-anchor="middle">F8</text>
+<text x="500" y="421" font-size="17" fill="#8a6a35" font-weight="700" text-anchor="middle">On the back</text>
+</svg>

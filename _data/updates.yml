@@ -2,6 +2,10 @@
 # about: App, Website or Desktop. No internal notes, build numbers, names of testers, or security problems that are not fixed yet.
 - date: 2027-01-01
   about: Desktop
+  title: Shepherd Desktop on a Steam Deck
+  text: A new guide shows how to install Mudlet on the Deck, add Shepherd Desktop, and give every button a job.
+- date: 2027-01-01
+  about: Desktop
   title: Shepherd Desktop is here, as an early version
   text: Download it for Mudlet and play on your computer, with five guides, from setup to quests.
 - date: 2027-01-01
