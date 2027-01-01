@@ -16,6 +16,7 @@
 
 ## When you need a hand
 - [Common questions](guides/common-questions.md)
+- [The community](community.md): the game's own pages, and maps and tools by players
 
 - [For testers](testers.md)
 - [Privacy policy](privacy.md)

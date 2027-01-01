@@ -39,4 +39,7 @@ When you have had enough, `ungroup` leaves the group and `follow me` stops you f
 ## When someone is unkind
 You do not have to put up with it. `ignore` and their name stops one person. `support` and your message reaches the game's staff.
 
+## Outside the game
+The game has its own Discord, and players have made maps, guides and tools for years. [The community](../community.md) shows where they are.
+
 **Next:** [Know your hero](know-your-hero.md)
