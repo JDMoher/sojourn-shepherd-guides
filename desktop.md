@@ -22,13 +22,13 @@ The same Realm with more room around it, and a proper chair. Shepherd Desktop pu
 
 ## Download
 
-{% if site.data.desktop.download %}<p><a class="go" href="{{ site.data.desktop.download }}">Download Shepherd Desktop {{ site.data.desktop.version }}</a></p>{% else %}> **Not ready to download yet.** We are still testing it in the real game. The button will be here when it is ready.{% endif %}
+{% if site.data.desktop.download %}<p><a class="go" href="{{ site.data.desktop.download }}">Download Shepherd Desktop {{ site.data.desktop.version }}</a></p>{% else %}> **Built, and being tested.** We are playing with it in the real game and fixing what we find. The download button will be here next.{% endif %}
 
 **What you will need:** a computer, a free TorilMUD account, and [Mudlet](https://www.mudlet.org/download/). Mudlet is a free program for playing text games on Windows, macOS and Linux. Shepherd Desktop is an add-on for it. You can install Mudlet today.
 
 ## Guides
 
-{% for g in site.data.desktop.guides %}- {% if g.url %}**[{{ g.title }}]({{ g.url | relative_url }})**{% else %}**{{ g.title }}** (coming later){% endif %}<br>{{ g.about }}
+{% for g in site.data.desktop.guides %}- {% if g.url %}**[{{ g.title }}]({{ g.url | relative_url }})**{% else %}**{{ g.title }}** (being written){% endif %}<br>{{ g.about }}
 {% endfor %}
 **New to the game?** Start with [Your account and your first hero](guides/account-and-first-hero.md). It is the same on a phone and a computer.
 

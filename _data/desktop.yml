@@ -2,7 +2,7 @@
 # To open the download: put the version and the file's address here. The page then shows the button.
 version:
 download:
-# Guides in order. A guide with a url becomes a link, the others show as coming later.
+# Guides in order. A guide with a url becomes a link, the others show as being written.
 guides:
   - {title: Set it up, about: "Install Mudlet, add Shepherd Desktop, and go through the first setup."}
   - {title: Your first evening on a computer, about: "What each window shows, and how to move it."}
