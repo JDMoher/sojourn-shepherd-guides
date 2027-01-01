@@ -42,3 +42,5 @@ Remove **SojournShepherd** in the Package Manager. Mudlet and your profile stay.
 
 ## What it keeps
 Your settings, maps and notes are files on your own computer. Shepherd Desktop sends nothing to us.
+
+**Next:** [Your first evening on a computer](desktop-first-evening.md)

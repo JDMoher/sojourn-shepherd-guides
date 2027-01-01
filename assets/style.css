@@ -147,3 +147,4 @@ th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:
 }
 .band .also{margin:34px 0 10px}
 @media(max-width:420px){main a[href^=mailto]{font-size:.94em}.sea .brand,.strip .brand{font-size:22px;line-height:44px}.menu summary{padding:0 12px}.sea .nav>a{padding:0 12px}}
+.shot{margin:1.4em 0}.shot img{display:block;max-width:100%;height:auto;border-radius:6px}.shot figcaption{margin-top:.5em;font-style:italic}

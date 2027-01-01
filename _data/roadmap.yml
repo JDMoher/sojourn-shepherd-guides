@@ -4,7 +4,7 @@
   items:
     - {title: A clearer main screen, text: "Your health, your foe and your next step at a glance."}
     - {title: An app that understands more, text: "It reads more of the game's own words, so it helps at the right moment."}
-    - {title: Shepherd Desktop, text: "An early version for your computer is here. We are testing it and writing its guides."}
+    - {title: Shepherd Desktop, text: "An early version for your computer is here. We are testing it in the real game."}
     - {title: This website, text: "Guides, the map, and a place for your ideas."}
 - name: Next
   about: What comes after that
