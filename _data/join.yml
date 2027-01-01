@@ -4,5 +4,5 @@
 # invite:  the testers' link from Play Console (Testers tab, "Copy link"). Empty = the Install page says the test is not open yet.
 # install: the app's address in Google Play.
 stage: ask
-invite:
+invite: https://play.google.com/apps/internaltest/4701543662958378278
 install: https://play.google.com/store/apps/details?id=com.mountainnotch.sojournshepherd
