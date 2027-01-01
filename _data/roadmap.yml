@@ -1,0 +1,19 @@
+# The Roadmap page. Only things that are decided, in players' words, without dates.
+- name: Now
+  about: What we are working on
+  items:
+    - {title: A clearer main screen, text: "Your health, your foe and your next step at a glance."}
+    - {title: An app that understands more, text: "It reads more of the game's own words, so it helps at the right moment."}
+    - {title: This website, text: "Guides, the map, and a place for your ideas."}
+- name: Next
+  about: What comes after that
+  items:
+    - {title: The first testers, text: "A small group plays for a month and tells us what to fix."}
+    - {title: A map that knows where you are, text: "Starting with Scardale, where new heroes begin."}
+    - {title: A welcome that helps you choose, text: "A few questions, and a first hero that fits you."}
+- name: Later
+  about: Ideas we want to get right
+  items:
+    - {title: Party Night, text: "An easy way to play with friends, each at home."}
+    - {title: Shepherd Desktop, text: "A download for your computer, with its own guides."}
+    - {title: Alerts with sound, text: "So you notice what matters, even when you look away."}

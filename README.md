@@ -18,6 +18,13 @@
 - [For testers](testers.md)
 - [Privacy policy](privacy.md)
 
+## What is happening
+- [Updates](updates.md)
+- [Roadmap](roadmap.md)
+- [Help and feedback](help.md)
+- [Safety and support](safety.md)
+- [Become a tester](join.md)
+
 ## Coming later
 - The play screen, button by button
 - Party Night: playing with friends

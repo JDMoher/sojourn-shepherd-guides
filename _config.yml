@@ -2,6 +2,12 @@ title: Sojourn Shepherd
 description: A modern way to play a classic fantasy realm told in words, on Android.
 url: https://sojournshepherd.mountainnotch.studio
 author: Mountain Notch Studios
+email: Studio@MountainRoadLearning.com
+# Turn to true once Discussions is switched on in the repository's settings. The Help page then links to the ideas board.
+ideas_board: false
+# Turn to true once private vulnerability reporting is switched on.
+private_reports: false
+include: [.well-known]
 relative_links:
   enabled: true
   collections: false

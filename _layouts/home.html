@@ -29,7 +29,9 @@ layout: base
   <div>
     <h2>You read, you choose, the Realm answers</h2>
     <p>The game tells you where you are and which ways lead out. Most choices are buttons, and you can always type. Other people are in the same realm at the same time.</p>
-    <p>The places under mist are coming later. The app is not on Google Play yet, because we are testing it first.</p>
+    <p>The app is not open to everyone yet, because we are testing it first. Places under mist are coming later.</p>
+    <p><a class="go" href="{{ '/join.html' | relative_url }}">Become a tester</a></p>
+    {% assign u = site.data.updates.first %}<p class="latest"><strong>Latest:</strong> {{ u.title }}, {{ u.date | date: "%B %-d, %Y" }}. <a href="{{ '/updates.html' | relative_url }}">All updates</a></p>
   </div>
   <div>
     <h2>All guides</h2>

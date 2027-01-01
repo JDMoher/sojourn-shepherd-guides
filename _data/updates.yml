@@ -1,0 +1,10 @@
+# The Updates page, newest first. Add one entry at the top for each milestone players should know about.
+# about: App, Website or Desktop. No internal notes, build numbers, names of testers, or security problems that are not fixed yet.
+- date: 2027-01-01
+  about: Website
+  title: The guide site is open
+  text: Step-by-step guides for new players, the Shepherd Map with more than 300 places, and a first look at Shepherd Desktop.
+- date: 2026-12-28
+  about: App
+  title: First version on Google Play, for our own testing
+  text: We now install and test the app through Google Play. It is not open to everyone yet.

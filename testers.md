@@ -1,5 +1,7 @@
 # For testers
 
+**Not a tester yet?** [Ask for a place](join.md).
+
 Thank you for walking this road early. You can test the app, this website, or both. For the app you need an Android phone or tablet, a Google account and about 30 days.
 
 ## What we ask
@@ -9,6 +11,7 @@ Thank you for walking this road early. You can test the app, this website, or bo
 
 ## How to tell us
 - In the app: Settings, then "Report a Problem".
+- By email: [{{ site.email }}](mailto:{{ site.email }}).
 - Here: [open a new issue](https://github.com/JDMoher/sojourn-shepherd-guides/issues/new/choose). Everyone can read issues, so leave out passwords, your email address and other players' names.
 
 ## This website
