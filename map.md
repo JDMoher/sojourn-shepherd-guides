@@ -10,7 +10,7 @@ permalink: /map.html
 1. **Choose a place.** Five well-known ones are buttons. The list beside them has every town, road, forest and cave.
 2. **Say where you want to go.** Search for a name, or tap a room on the map.
 3. **Follow the red dots.** The list beside the map has each turn, and the short letters you can type in the game.
-4. **Walk it here first** with the North, East, South and West buttons. The red traveler shows where you are, and never complains about the walking.
+4. **Walk it here first** with the North, East, South and West buttons. The Wizard shows where you are, and never complains about the walking.
 
 **Leaving town?** "Ways to other places" lists where the roads lead. Walk over the edge and the next map opens.
 
@@ -40,4 +40,6 @@ Type a direction or only its first letter: `n`, `e`, `s`, `w`, `u` for up and `d
 
 ## Credits
 
-The map data is from [NyyLIB](https://github.com/Nyyrazzilyss/NyyLIB) by Nyyr and contributors, used and changed under the [GNU General Public License, version 2]({{ '/assets/maps/LICENSE.txt' | relative_url }}). What we changed, and how to use the files yourself, is in the [notes]({{ '/assets/maps/README.txt' | relative_url }}).
+Players have mapped this realm for more than twenty years. Our thanks go to Cherzra, Yarash, Todrael, Lilithelle, the Shadows of Imphras, Kegor, Rew, Pinky, jau, Nolumakil and everyone whose name we do not know. [Their maps](community.md#maps-by-players) are worth a visit.
+
+The map data on this page is from [NyyLIB](https://github.com/Nyyrazzilyss/NyyLIB) by Nyyr and contributors, used and changed under the [GNU General Public License, version 2]({{ '/assets/maps/LICENSE.txt' | relative_url }}). What we changed, and how to use the files yourself, is in the [notes]({{ '/assets/maps/README.txt' | relative_url }}).
