@@ -23,17 +23,18 @@ groups:
   items:
   - {title: Toril Maps, url: "https://www.grokh.com/todrael/maps/", by: "Cherzra, Yarash and others, collected by Todrael", text: "Fifteen drawn maps of towns and lands for newer players, such as Scardale, Waterdeep and Mithril Hall.", status: open, note: "From 2003 to 2006, so some places have changed."}
   - {title: Road map, url: "https://torilmudinfo.xyz/map.php", by: TorilMUD Information, text: "One large picture of the roads between towns and zones.", status: open}
-  - {title: Zone Maps on the Valkurian Blades board, url: "https://www.tapatalk.com/groups/triteriumbbs/", by: "Rew, Kegor, Pinky, jau, Nolumakil and others", text: "36 topics with maps of single zones. Look for Zone Maps in the list.", status: open, note: "A bulletin board. You can read as a guest, and you need an account to write."}
+  - {title: Zone Maps on the Valkurian Blades board, url: "https://www.tapatalk.com/groups/triteriumbbs/", by: "Rew, Kegor, Pinky, jau, Nolumakil and others", text: "36 topics with maps of single zones. Look for Zone Maps in the list.", status: open, note: "A guild's bulletin board. You can read as a guest, and you need an account to write. Other parts of the board hold quest answers, so look away if you want to find them yourself."}
   - {title: Land Map of TorilMUD, url: "http://homeofsherilith.net/02_torilmud_eng.html", by: "Lilithelle, on Sherilith's site", text: "A drawn map of the lands, from June 2007, with stories of the old days.", status: unknown, note: "An older site without a secure version."}
   - {title: Maps at Riders of Faerun, url: "https://faerunriders.weebly.com/maps.html", by: "Shadows of Imphras, a guild", text: "Map files for older game programs, and a page about the guild that made them.", status: open, note: "Some links on the page lead to sites that may be gone."}
   - {title: TorilMap, url: "http://members.shaw.ca/ne1/TorilMap.htm", by: Lilithelle, text: "An interactive map, long before ours.", status: unknown, note: "It was on an internet provider's old web space and did not answer us. Do you know a copy? Tell us."}
 - name: Guides and tools by players
   about: Made in people's free time, for everyone. Say thank you when you meet them.
   items:
-  - {title: TorilMUD Information, url: "https://torilmudinfo.xyz/", by: its players, text: "Races, classes, towns and a list of zones with their levels.", status: open, note: "It has answers to quests, so look away if you want to find them yourself."}
+  - {title: TorilMUD Information, url: "https://torilmudinfo.xyz/", by: its players, text: "Races, classes, towns and a list of zones with their levels.", status: open, note: "Its zone guides give away some secrets, so look away if you want to find them yourself."}
   - {title: TorilEQ, url: "https://www.grokh.com/torileq/", by: "Kegor, Nerun, Katumi and Todrael", text: "Search thousands of items by name, zone or what they do. Updated often.", status: open}
   - {title: Toril EQ Database, url: "https://toril.utopiaprogramming.com/", by: Innova, text: "Another search for items.", status: open, note: "Last updated in June 2021."}
   - {title: Todrael's guides, url: "https://www.grokh.com/todrael/guides/", by: Todrael, text: "A newbie guide, and one guide for each of twelve classes.", status: open, note: "From 2003, so some advice is out of date."}
+  - {title: The Ancient Gaming Noob, url: "https://tagn.wordpress.com/category/torilmud/", by: "a player's blog", text: "The game's history, and its newer changes told in plain words.", status: open}
   - {title: TorilScript, url: "https://github.com/Hibbidy/TorilScript", by: Hibbidy, text: "An add-on for playing in Mudlet on a computer.", status: open}
   - {title: PetUI, url: "https://github.com/Hibbidy/PetUI", by: Hibbidy, text: "A Mudlet window for wizards and their familiars.", status: open}
   - {title: TorilLIB, url: "https://github.com/zenevan/TorilLIB-Distro", by: zenevan, text: "An add-on for Mudlet, still being built.", status: open}
