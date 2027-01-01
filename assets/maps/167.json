@@ -1,0 +1,1 @@
+{"name":"Pirate Ship, Captain's Fancy","home":0,"rooms":[["On the Maindeck",1,0,0,"street",""],["On the Aft Deck",2,0,0,"street",""],["On the Foredeck",0,0,0,"street",""]],"ways":[{"e":1,"w":2},{"w":0},{"e":0}],"out":[]}

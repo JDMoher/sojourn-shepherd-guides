@@ -1,0 +1,1562 @@
+[
+{
+"id": 206,
+"name": "A'Quarthus Velg'Larn",
+"rooms": 126
+},
+{
+"id": 253,
+"name": "The Abandoned Monastery",
+"rooms": 106
+},
+{
+"id": 214,
+"name": "Abandoned Temple",
+"rooms": 47
+},
+{
+"id": 63,
+"name": "The Adamantite Mine",
+"rooms": 91
+},
+{
+"id": 7,
+"name": "Ako Village",
+"rooms": 56
+},
+{
+"id": 303,
+"name": "Alabaster Caverns",
+"rooms": 108
+},
+{
+"id": 26,
+"name": "Alterian Region: Mountains",
+"rooms": 108
+},
+{
+"id": 25,
+"name": "Alterian Region: Wilderness",
+"rooms": 99
+},
+{
+"id": 323,
+"name": "Amenth'G'narr",
+"rooms": 83
+},
+{
+"id": 298,
+"name": "Ancient Mines",
+"rooms": 99
+},
+{
+"id": 123,
+"name": "The Ancient Oak",
+"rooms": 12
+},
+{
+"id": 80,
+"name": "The Ant Farm",
+"rooms": 102
+},
+{
+"id": 179,
+"name": "Arnd'ir",
+"rooms": 104
+},
+{
+"id": 208,
+"name": "Ashgorrock, the Gargoyle City",
+"rooms": 97
+},
+{
+"id": 217,
+"name": "Ashrumite Village",
+"rooms": 139
+},
+{
+"id": 85,
+"name": "Ashstone",
+"rooms": 387
+},
+{
+"id": 84,
+"name": "Ashstone Keep Road",
+"rooms": 96
+},
+{
+"id": 88,
+"name": "Ashstone Refugee Camp",
+"rooms": 4
+},
+{
+"id": 30,
+"name": "The Ashstone Trail",
+"rooms": 70
+},
+{
+"id": 89,
+"name": "The Astral Plane: Main Grid",
+"rooms": 127
+},
+{
+"id": 90,
+"name": "The Astral Plane: Side Areas",
+"rooms": 59
+},
+{
+"id": 200,
+"name": "Bahamut's Palace",
+"rooms": 234
+},
+{
+"id": 255,
+"name": "Baldur's Gate: Docks",
+"rooms": 93
+},
+{
+"id": 254,
+"name": "Baldur's Gate: Main City",
+"rooms": 615
+},
+{
+"id": 257,
+"name": "Baldur's Gate: Wave Dancer",
+"rooms": 63
+},
+{
+"id": 243,
+"name": "The Bandit Hideout",
+"rooms": 95
+},
+{
+"id": 327,
+"name": "Barbarian Encampment",
+"rooms": 32
+},
+{
+"id": 132,
+"name": "The Basin Wastes",
+"rooms": 200
+},
+{
+"id": 77,
+"name": "Beluir: City of Halflings",
+"rooms": 418
+},
+{
+"id": 113,
+"name": "Beneath the Ancient Pyramid",
+"rooms": 1
+},
+{
+"id": 197,
+"name": "The Blackwood",
+"rooms": 37
+},
+{
+"id": 81,
+"name": "The Blood Bayou",
+"rooms": 39
+},
+{
+"id": 264,
+"name": "Bloodtusk",
+"rooms": 292
+},
+{
+"id": 271,
+"name": "The Brain Stem Tunnel",
+"rooms": 185
+},
+{
+"id": 129,
+"name": "Bryn Shander",
+"rooms": 540
+},
+{
+"id": 174,
+"name": "Calimport Palace Vault",
+"rooms": 99
+},
+{
+"id": 168,
+"name": "Calimport, The Barracuda",
+"rooms": 5
+},
+{
+"id": 162,
+"name": "Calimport, the City",
+"rooms": 308
+},
+{
+"id": 164,
+"name": "Calimport, the Docks",
+"rooms": 90
+},
+{
+"id": 165,
+"name": "Calimport, the Palace",
+"rooms": 61
+},
+{
+"id": 166,
+"name": "Calimport, The Sea Sprite",
+"rooms": 68
+},
+{
+"id": 163,
+"name": "Calimport, the Sewers",
+"rooms": 79
+},
+{
+"id": 245,
+"name": "Calimshan Beach",
+"rooms": 100
+},
+{
+"id": 95,
+"name": "The Calimshan Desert",
+"rooms": 537
+},
+{
+"id": 173,
+"name": "Caravan Trail to the Ten Towns",
+"rooms": 87
+},
+{
+"id": 266,
+"name": "Castle Drulak",
+"rooms": 297
+},
+{
+"id": 23,
+"name": "Caves of Mt. Skelenak",
+"rooms": 141
+},
+{
+"id": 18,
+"name": "Central Waterdeep Main City",
+"rooms": 147
+},
+{
+"id": 188,
+"name": "Choking Palace",
+"rooms": 182
+},
+{
+"id": 62,
+"name": "The Citadel",
+"rooms": 200
+},
+{
+"id": 118,
+"name": "Cityguard's Armoury",
+"rooms": 10
+},
+{
+"id": 202,
+"name": "Cloud Realms of Arlurrium",
+"rooms": 246
+},
+{
+"id": 152,
+"name": "The Comarian Mines",
+"rooms": 437
+},
+{
+"id": 13,
+"name": "The Conquered Village",
+"rooms": 79
+},
+{
+"id": 357,
+"name": "Crypt of Dragons",
+"rooms": 99
+},
+{
+"id": 304,
+"name": "Crystal Caverns",
+"rooms": 61
+},
+{
+"id": 185,
+"name": "The Curse of Newhaven",
+"rooms": 97
+},
+{
+"id": 186,
+"name": "The Curse of Newhaven II",
+"rooms": 49
+},
+{
+"id": 198,
+"name": "Cursed Cemetery",
+"rooms": 61
+},
+{
+"id": 242,
+"name": "The Cursed City of West Falls",
+"rooms": 92
+},
+{
+"id": 306,
+"name": "The Dark Dominion",
+"rooms": 100
+},
+{
+"id": 150,
+"name": "Dark Forest",
+"rooms": 155
+},
+{
+"id": 263,
+"name": "Darkhold Castle",
+"rooms": 166
+},
+{
+"id": 310,
+"name": "Darklake",
+"rooms": 403
+},
+{
+"id": 172,
+"name": "The Darktree",
+"rooms": 176
+},
+{
+"id": 15,
+"name": "The Deep Jungle",
+"rooms": 67
+},
+{
+"id": 110,
+"name": "Deep Within the Toadsquat Mnts",
+"rooms": 216
+},
+{
+"id": 241,
+"name": "The Defense of Longhollow",
+"rooms": 100
+},
+{
+"id": 156,
+"name": "Demiplane of Artimus Nevarlith",
+"rooms": 196
+},
+{
+"id": 134,
+"name": "The Derro Pit",
+"rooms": 87
+},
+{
+"id": 146,
+"name": "Desert City of Nizari",
+"rooms": 187
+},
+{
+"id": 335,
+"name": "Desert near Calimport, part 1",
+"rooms": 183
+},
+{
+"id": 336,
+"name": "Desert near Calimport, part 2",
+"rooms": 183
+},
+{
+"id": 100,
+"name": "Dobluth Kyor: Main City",
+"rooms": 192
+},
+{
+"id": 239,
+"name": "Dragonsfall Forest",
+"rooms": 12
+},
+{
+"id": 302,
+"name": "Dragonspear Castle",
+"rooms": 395
+},
+{
+"id": 309,
+"name": "The Dragonspine Mountains Trail",
+"rooms": 189
+},
+{
+"id": 83,
+"name": "The Dread Mist",
+"rooms": 82
+},
+{
+"id": 220,
+"name": "The Drider Cavern",
+"rooms": 76
+},
+{
+"id": 210,
+"name": "The Druid Forest",
+"rooms": 58
+},
+{
+"id": 184,
+"name": "Druids Grove",
+"rooms": 32
+},
+{
+"id": 247,
+"name": "The Dusk Road",
+"rooms": 258
+},
+{
+"id": 225,
+"name": "The Dwarven Mining Settlement",
+"rooms": 120
+},
+{
+"id": 82,
+"name": "Earth Plane",
+"rooms": 192
+},
+{
+"id": 130,
+"name": "The Eastway",
+"rooms": 96
+},
+{
+"id": 148,
+"name": "The Elder Anthology",
+"rooms": 39
+},
+{
+"id": 155,
+"name": "The Elder Forest",
+"rooms": 97
+},
+{
+"id": 22,
+"name": "The Elemental Groves",
+"rooms": 165
+},
+{
+"id": 131,
+"name": "The Elemental Plane of Magma",
+"rooms": 140
+},
+{
+"id": 324,
+"name": "Elg'cahl Niar",
+"rooms": 98
+},
+{
+"id": 109,
+"name": "The Ethereal Plane",
+"rooms": 127
+},
+{
+"id": 70,
+"name": "Evermeet Bay",
+"rooms": 147
+},
+{
+"id": 331,
+"name": "Evermeet: Ancient Forest-1",
+"rooms": 100
+},
+{
+"id": 329,
+"name": "Evermeet: East Coast Road North",
+"rooms": 102
+},
+{
+"id": 293,
+"name": "Evermeet: Elven Settlement",
+"rooms": 99
+},
+{
+"id": 301,
+"name": "Evermeet: Hidden Mine",
+"rooms": 132
+},
+{
+"id": 328,
+"name": "Evermeet: Main Road",
+"rooms": 109
+},
+{
+"id": 333,
+"name": "Evermeet: Road to Elven Settlement",
+"rooms": 72
+},
+{
+"id": 299,
+"name": "Evermeet: Rogue's Lair",
+"rooms": 102
+},
+{
+"id": 321,
+"name": "Evermeet: Scorched Forest",
+"rooms": 28
+},
+{
+"id": 322,
+"name": "Evermeet: Serene Forest",
+"rooms": 100
+},
+{
+"id": 330,
+"name": "Evermeet: West Coast Road North",
+"rooms": 13
+},
+{
+"id": 294,
+"name": "The Evermoor Way",
+"rooms": 100
+},
+{
+"id": 65,
+"name": "The Evermoors",
+"rooms": 128
+},
+{
+"id": 75,
+"name": "Faang: City of Ogres",
+"rooms": 686
+},
+{
+"id": 67,
+"name": "Faerie Realm",
+"rooms": 197
+},
+{
+"id": 227,
+"name": "Farm of the Undead",
+"rooms": 88
+},
+{
+"id": 297,
+"name": "Fire Giant Lair",
+"rooms": 66
+},
+{
+"id": 228,
+"name": "Fire Giants Village",
+"rooms": 160
+},
+{
+"id": 194,
+"name": "The Floating Fortress of Izan Frosteyes",
+"rooms": 87
+},
+{
+"id": 248,
+"name": "The Fog Enshrouded Wood",
+"rooms": 205
+},
+{
+"id": 337,
+"name": "Forest near Bloodtusk",
+"rooms": 184
+},
+{
+"id": 352,
+"name": "Forest near Faang",
+"rooms": 183
+},
+{
+"id": 353,
+"name": "Forest near Leuthilspar",
+"rooms": 183
+},
+{
+"id": 354,
+"name": "Forest near Leuthilspar, part 2",
+"rooms": 183
+},
+{
+"id": 351,
+"name": "Forest near Waterdeep",
+"rooms": 183
+},
+{
+"id": 101,
+"name": "The Forest of Mir",
+"rooms": 89
+},
+{
+"id": 320,
+"name": "The Fortress of the Dragon Cult",
+"rooms": 37
+},
+{
+"id": 53,
+"name": "Ghore: City of Trolls",
+"rooms": 388
+},
+{
+"id": 133,
+"name": "Gloomhaven",
+"rooms": 276
+},
+{
+"id": 136,
+"name": "The Gloomhaven Barge",
+"rooms": 2
+},
+{
+"id": 216,
+"name": "The Golem Forge",
+"rooms": 172
+},
+{
+"id": 28,
+"name": "The Great Harbor of Waterdeep",
+"rooms": 121
+},
+{
+"id": 46,
+"name": "Great Northern Road",
+"rooms": 76
+},
+{
+"id": 270,
+"name": "The Greycloak Hills",
+"rooms": 191
+},
+{
+"id": 48,
+"name": "Griffon's Nest",
+"rooms": 183
+},
+{
+"id": 29,
+"name": "The Guilds of Waterdeep",
+"rooms": 30
+},
+{
+"id": 192,
+"name": "A Halruaan Airship 1",
+"rooms": 153
+},
+{
+"id": 193,
+"name": "A Halruaan Airship 2",
+"rooms": 8
+},
+{
+"id": 275,
+"name": "Havenport",
+"rooms": 126
+},
+{
+"id": 125,
+"name": "The Headquarters of the Twisted Rune",
+"rooms": 119
+},
+{
+"id": 56,
+"name": "Herd Island Chasm",
+"rooms": 19
+},
+{
+"id": 149,
+"name": "The High Road: Side Areas",
+"rooms": 15
+},
+{
+"id": 344,
+"name": "Hills near Ashrumite",
+"rooms": 183
+},
+{
+"id": 338,
+"name": "Hills near Bloodtusk",
+"rooms": 183
+},
+{
+"id": 339,
+"name": "Hills near Bloodtusk, part 2",
+"rooms": 183
+},
+{
+"id": 345,
+"name": "Hills near Griffon's Nest",
+"rooms": 183
+},
+{
+"id": 343,
+"name": "Hills near Waterdeep",
+"rooms": 183
+},
+{
+"id": 158,
+"name": "Hive of the Manscorpions",
+"rooms": 260
+},
+{
+"id": 204,
+"name": "Hulburg",
+"rooms": 474
+},
+{
+"id": 182,
+"name": "Hulburg Trail",
+"rooms": 199
+},
+{
+"id": 169,
+"name": "Hyssk Ship/Dragon Turtle Path",
+"rooms": 38
+},
+{
+"id": 76,
+"name": "The Ice Prison",
+"rooms": 68
+},
+{
+"id": 272,
+"name": "IceCrag Castle",
+"rooms": 219
+},
+{
+"id": 273,
+"name": "IceCrag Castle: Lower Level",
+"rooms": 176
+},
+{
+"id": 312,
+"name": "Illithid Enclave",
+"rooms": 83
+},
+{
+"id": 52,
+"name": "IX Curtain",
+"rooms": 40
+},
+{
+"id": 57,
+"name": "Ixarkon Prison",
+"rooms": 121
+},
+{
+"id": 269,
+"name": "Ixarkon: City of Mindflayers",
+"rooms": 201
+},
+{
+"id": 267,
+"name": "Jotunheim",
+"rooms": 272
+},
+{
+"id": 138,
+"name": "The Jungle City of Hyssk",
+"rooms": 360
+},
+{
+"id": 346,
+"name": "Jungle near Hyssk",
+"rooms": 183
+},
+{
+"id": 347,
+"name": "Jungle near Hyssk, part 2",
+"rooms": 183
+},
+{
+"id": 219,
+"name": "Jungle Village of the Batiri",
+"rooms": 90
+},
+{
+"id": 190,
+"name": "The Jungles of Ssrynss",
+"rooms": 147
+},
+{
+"id": 78,
+"name": "The Keep of Finn McCumhail",
+"rooms": 88
+},
+{
+"id": 45,
+"name": "Klauthen Vale",
+"rooms": 43
+},
+{
+"id": 300,
+"name": "Kobold Caverns",
+"rooms": 81
+},
+{
+"id": 5,
+"name": "Kobold Settlement",
+"rooms": 99
+},
+{
+"id": 313,
+"name": "The Labyrinth",
+"rooms": 495
+},
+{
+"id": 27,
+"name": "Labyrinth of No Return",
+"rooms": 296
+},
+{
+"id": 231,
+"name": "Lair of the Deep Dragon",
+"rooms": 100
+},
+{
+"id": 61,
+"name": "Lake Skeldrach",
+"rooms": 72
+},
+{
+"id": 59,
+"name": "Lake Skeldrach Island",
+"rooms": 96
+},
+{
+"id": 60,
+"name": "Lake Skeldrach Shore",
+"rooms": 84
+},
+{
+"id": 54,
+"name": "Lava Tubes One",
+"rooms": 157
+},
+{
+"id": 55,
+"name": "Lava Tubes Two",
+"rooms": 6
+},
+{
+"id": 38,
+"name": "Leuthilspar: City of Elves",
+"rooms": 283
+},
+{
+"id": 288,
+"name": "Lizard Marsh",
+"rooms": 188
+},
+{
+"id": 187,
+"name": "The Llyrath Forest",
+"rooms": 99
+},
+{
+"id": 159,
+"name": "Lost Library of the Seer Kings",
+"rooms": 93
+},
+{
+"id": 195,
+"name": "The Lost Pyramid",
+"rooms": 84
+},
+{
+"id": 44,
+"name": "The Lost Treasure of Zaor",
+"rooms": 62
+},
+{
+"id": 64,
+"name": "The Lurkwood",
+"rooms": 91
+},
+{
+"id": 308,
+"name": "The Luskan Outpost",
+"rooms": 65
+},
+{
+"id": 105,
+"name": "The Marching Mountains",
+"rooms": 40
+},
+{
+"id": 240,
+"name": "Menden-on-the-Deep",
+"rooms": 69
+},
+{
+"id": 317,
+"name": "Menzoberranzan",
+"rooms": 551
+},
+{
+"id": 205,
+"name": "The Minotaur Outpost",
+"rooms": 93
+},
+{
+"id": 252,
+"name": "The Mirar Ferry",
+"rooms": 5
+},
+{
+"id": 265,
+"name": "Mistywood",
+"rooms": 201
+},
+{
+"id": 326,
+"name": "Mithril Hall Palace",
+"rooms": 99
+},
+{
+"id": 34,
+"name": "Mithril Hall: City of Dwarves",
+"rooms": 292
+},
+{
+"id": 161,
+"name": "Mosswood Village",
+"rooms": 180
+},
+{
+"id": 203,
+"name": "Muspelhiem",
+"rooms": 445
+},
+{
+"id": 124,
+"name": "Myrloch Vale",
+"rooms": 178
+},
+{
+"id": 235,
+"name": "Myth Drannor-Central City",
+"rooms": 187
+},
+{
+"id": 233,
+"name": "Myth Drannor-Eastern City",
+"rooms": 199
+},
+{
+"id": 236,
+"name": "Myth Drannor-Western City",
+"rooms": 199
+},
+{
+"id": 259,
+"name": "Myth Unnohyr",
+"rooms": 95
+},
+{
+"id": 140,
+"name": "The Necromancer's Laboratory",
+"rooms": 98
+},
+{
+"id": 181,
+"name": "Neshkal: The Dragon Trail",
+"rooms": 95
+},
+{
+"id": 218,
+"name": "The Neverwinter Wood",
+"rooms": 158
+},
+{
+"id": 74,
+"name": "New Cavecity",
+"rooms": 96
+},
+{
+"id": 122,
+"name": "New Moonshae Island I",
+"rooms": 169
+},
+{
+"id": 94,
+"name": "New Nhavan Island",
+"rooms": 99
+},
+{
+"id": 126,
+"name": "The New Trackless Sea",
+"rooms": 3
+},
+{
+"id": 86,
+"name": "The Nightwood",
+"rooms": 49
+},
+{
+"id": 87,
+"name": "Nightwood Border",
+"rooms": 31
+},
+{
+"id": 127,
+"name": "The Nine Hells: Avernus",
+"rooms": 300
+},
+{
+"id": 128,
+"name": "The Nine Hells: Avernus: Bronze Citadel",
+"rooms": 167
+},
+{
+"id": 358,
+"name": "Nine Hells: Dis",
+"rooms": 599
+},
+{
+"id": 251,
+"name": "The Northern Caravan Trail",
+"rooms": 68
+},
+{
+"id": 249,
+"name": "The Northern High Road",
+"rooms": 34
+},
+{
+"id": 250,
+"name": "The Northern High Road-2",
+"rooms": 50
+},
+{
+"id": 17,
+"name": "Northern Waterdeep Main City",
+"rooms": 185
+},
+{
+"id": 296,
+"name": "Ogre Lair",
+"rooms": 100
+},
+{
+"id": 183,
+"name": "The Onyx Tower of Illusion",
+"rooms": 44
+},
+{
+"id": 157,
+"name": "Ophidian Jungle",
+"rooms": 96
+},
+{
+"id": 142,
+"name": "The Orcish Hall of Plunder",
+"rooms": 81
+},
+{
+"id": 207,
+"name": "The Para-Elemental Plane of Ice",
+"rooms": 155
+},
+{
+"id": 92,
+"name": "Pirate Isles",
+"rooms": 180
+},
+{
+"id": 167,
+"name": "Pirate Ship, Captain's Fancy",
+"rooms": 3
+},
+{
+"id": 119,
+"name": "The Pit of Souls",
+"rooms": 22
+},
+{
+"id": 114,
+"name": "The Plane of Air part one",
+"rooms": 123
+},
+{
+"id": 117,
+"name": "The Plane of Fire -Planar Grid-",
+"rooms": 122
+},
+{
+"id": 115,
+"name": "The Plane of Fire part one",
+"rooms": 105
+},
+{
+"id": 116,
+"name": "The Plane of Fire Part Two",
+"rooms": 141
+},
+{
+"id": 201,
+"name": "The Plane of Smoke",
+"rooms": 105
+},
+{
+"id": 141,
+"name": "Randars Hideout",
+"rooms": 45
+},
+{
+"id": 325,
+"name": "The Rat Hills",
+"rooms": 148
+},
+{
+"id": 295,
+"name": "The Rauvin Ride",
+"rooms": 99
+},
+{
+"id": 262,
+"name": "The Reaching Woods: Part I",
+"rooms": 170
+},
+{
+"id": 50,
+"name": "The Realms Master: Ship",
+"rooms": 36
+},
+{
+"id": 39,
+"name": "Ribcage: Gate Town to Baator",
+"rooms": 142
+},
+{
+"id": 139,
+"name": "The River Trail to Hyssk",
+"rooms": 91
+},
+{
+"id": 234,
+"name": "Roads of Cormanthor",
+"rooms": 99
+},
+{
+"id": 97,
+"name": "The Roads of the Heartland",
+"rooms": 358
+},
+{
+"id": 98,
+"name": "The Roads of the Heartland 2",
+"rooms": 105
+},
+{
+"id": 151,
+"name": "Rogath Swamp",
+"rooms": 77
+},
+{
+"id": 289,
+"name": "The Ruined Keep",
+"rooms": 82
+},
+{
+"id": 258,
+"name": "The Ruins of Undermountain I",
+"rooms": 465
+},
+{
+"id": 260,
+"name": "The Ruins of Undermountain II",
+"rooms": 463
+},
+{
+"id": 137,
+"name": "Ruins of Yath Oloth",
+"rooms": 285
+},
+{
+"id": 143,
+"name": "Rurrgr T'ohrr",
+"rooms": 90
+},
+{
+"id": 213,
+"name": "Scardale",
+"rooms": 189
+},
+{
+"id": 21,
+"name": "The Scardale Sewers",
+"rooms": 49
+},
+{
+"id": 33,
+"name": "Scornubel",
+"rooms": 491
+},
+{
+"id": 244,
+"name": "Scornubel Ferry",
+"rooms": 41
+},
+{
+"id": 305,
+"name": "Seaweed Tribe",
+"rooms": 33
+},
+{
+"id": 147,
+"name": "The Sedawi Mountain Village",
+"rooms": 167
+},
+{
+"id": 211,
+"name": "Seelie Faerie Court",
+"rooms": 58
+},
+{
+"id": 315,
+"name": "Settlestone",
+"rooms": 89
+},
+{
+"id": 199,
+"name": "The Seven Heavens: Lunia",
+"rooms": 186
+},
+{
+"id": 196,
+"name": "The Sewers of Waterdeep",
+"rooms": 105
+},
+{
+"id": 120,
+"name": "The Shadow Swamp",
+"rooms": 44
+},
+{
+"id": 51,
+"name": "The Silver Lady: Ship",
+"rooms": 36
+},
+{
+"id": 237,
+"name": "Silverymoon, Gem of the North",
+"rooms": 754
+},
+{
+"id": 277,
+"name": "Skerttd-Gul",
+"rooms": 464
+},
+{
+"id": 222,
+"name": "Skullport, Port of Shadows",
+"rooms": 1466
+},
+{
+"id": 342,
+"name": "Snowfields near Griffon's Nest",
+"rooms": 183
+},
+{
+"id": 340,
+"name": "Snowfields near Mithril Hall",
+"rooms": 183
+},
+{
+"id": 341,
+"name": "Snowfields near Mithril Hall, part 2",
+"rooms": 183
+},
+{
+"id": 215,
+"name": "Soulprison of Bhaal",
+"rooms": 70
+},
+{
+"id": 72,
+"name": "Southern Forest",
+"rooms": 192
+},
+{
+"id": 16,
+"name": "Southern Waterdeep Main City",
+"rooms": 234
+},
+{
+"id": 226,
+"name": "Spiderhaunt Woods",
+"rooms": 157
+},
+{
+"id": 276,
+"name": "The Spirit Raven",
+"rooms": 28
+},
+{
+"id": 290,
+"name": "The Stag Forest",
+"rooms": 98
+},
+{
+"id": 93,
+"name": "Stronghold of Trahern Oakvale",
+"rooms": 98
+},
+{
+"id": 291,
+"name": "The Stump Bog",
+"rooms": 93
+},
+{
+"id": 79,
+"name": "The Sunken Slave City",
+"rooms": 98
+},
+{
+"id": 189,
+"name": "The Swamps of Meilech",
+"rooms": 138
+},
+{
+"id": 274,
+"name": "Swift-Steel Company",
+"rooms": 95
+},
+{
+"id": 144,
+"name": "The Sylvan Glades",
+"rooms": 337
+},
+{
+"id": 268,
+"name": "Talenrock",
+"rooms": 69
+},
+{
+"id": 66,
+"name": "Talthalra Haszakkin",
+"rooms": 298
+},
+{
+"id": 246,
+"name": "The Tarsellian Forest",
+"rooms": 205
+},
+{
+"id": 58,
+"name": "The Temple of Baphomet",
+"rooms": 65
+},
+{
+"id": 153,
+"name": "The Temple of Blipdoolpoolp",
+"rooms": 57
+},
+{
+"id": 229,
+"name": "Temple of Dumathoin",
+"rooms": 196
+},
+{
+"id": 319,
+"name": "The Temple of Ghaunadaur",
+"rooms": 185
+},
+{
+"id": 154,
+"name": "The Temple of the Moon",
+"rooms": 70
+},
+{
+"id": 160,
+"name": "The Temple of Twisted Flesh",
+"rooms": 94
+},
+{
+"id": 171,
+"name": "Thunderhead Peak",
+"rooms": 56
+},
+{
+"id": 112,
+"name": "Tiamat: The Lair",
+"rooms": 58
+},
+{
+"id": 111,
+"name": "Tiamat: The Pillar of Skulls",
+"rooms": 50
+},
+{
+"id": 73,
+"name": "Tower of High Sorcery One",
+"rooms": 57
+},
+{
+"id": 314,
+"name": "The Tower of Kenjin",
+"rooms": 23
+},
+{
+"id": 209,
+"name": "Tower of the Elementalist",
+"rooms": 130
+},
+{
+"id": 311,
+"name": "The Trade Way",
+"rooms": 281
+},
+{
+"id": 261,
+"name": "The Trader's Road",
+"rooms": 198
+},
+{
+"id": 9,
+"name": "The Troll Hills",
+"rooms": 150
+},
+{
+"id": 121,
+"name": "Troll King",
+"rooms": 99
+},
+{
+"id": 191,
+"name": "Trollbark",
+"rooms": 298
+},
+{
+"id": 135,
+"name": "The Tunnel of Dread",
+"rooms": 158
+},
+{
+"id": 35,
+"name": "The Tunnel to Ardn'ir",
+"rooms": 150
+},
+{
+"id": 349,
+"name": "Underdark near Gloomhaven",
+"rooms": 189
+},
+{
+"id": 348,
+"name": "Underdark near Ixarkon",
+"rooms": 183
+},
+{
+"id": 350,
+"name": "Underdark near the Forest of Mir",
+"rooms": 183
+},
+{
+"id": 232,
+"name": "UnderDark River Ruins",
+"rooms": 95
+},
+{
+"id": 334,
+"name": "The Underdark Trade Route",
+"rooms": 152
+},
+{
+"id": 307,
+"name": "Underdark Tunnels",
+"rooms": 98
+},
+{
+"id": 24,
+"name": "The Underworld",
+"rooms": 214
+},
+{
+"id": 221,
+"name": "Unseelie Faerie Court",
+"rooms": 299
+},
+{
+"id": 10,
+"name": "Valley of Crushk",
+"rooms": 90
+},
+{
+"id": 49,
+"name": "The Valley of Graydawn",
+"rooms": 92
+},
+{
+"id": 238,
+"name": "Veldrin Z'har",
+"rooms": 77
+},
+{
+"id": 47,
+"name": "Village of Split Shield",
+"rooms": 99
+},
+{
+"id": 96,
+"name": "Viperstongue Outpost",
+"rooms": 29
+},
+{
+"id": 318,
+"name": "Water Plane",
+"rooms": 193
+},
+{
+"id": 69,
+"name": "The Waterdeep Coast Road",
+"rooms": 86
+},
+{
+"id": 20,
+"name": "Waterdeep Trails",
+"rooms": 21
+},
+{
+"id": 292,
+"name": "The Way Inn",
+"rooms": 69
+},
+{
+"id": 31,
+"name": "The Western Realms",
+"rooms": 271
+},
+{
+"id": 356,
+"name": "Westgate",
+"rooms": 903
+},
+{
+"id": 19,
+"name": "Wilderness Roads",
+"rooms": 59
+},
+{
+"id": 71,
+"name": "The Wildland Trails",
+"rooms": 99
+},
+{
+"id": 316,
+"name": "Wormwrithings",
+"rooms": 187
+},
+{
+"id": 224,
+"name": "Wyllowwood",
+"rooms": 291
+},
+{
+"id": 212,
+"name": "Yggdrasil",
+"rooms": 17
+},
+{
+"id": 230,
+"name": "Zhentil Keep",
+"rooms": 382
+}
+]

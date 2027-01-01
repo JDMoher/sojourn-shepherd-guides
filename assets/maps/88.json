@@ -1,0 +1,1 @@
+{"name":"Ashstone Refugee Camp","home":0,"rooms":[["In a Narrow Gorge",1,2,0,"street",""],["In a Narrow Gorge",0,2,0,"street",""],["In a Narrow Gorge",1,0,0,"street",""],["In a Narrow Gorge",1,1,0,"street",""]],"ways":[{"n":3,"w":1},{"e":0},{"s":3},{"n":2,"s":0}],"out":[[1,"s",30,28],[2,"w",84,63]]}

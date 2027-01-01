@@ -23,3 +23,9 @@
 - title: Common questions
   url: /guides/common-questions.html
   about: Money, idle time, and playing with friends.
+- title: Shepherd Map
+  url: /map.html
+  about: Explore every town, road and forest, and find your way.
+  go: Open the map
+  x: 1186
+  y: 222
