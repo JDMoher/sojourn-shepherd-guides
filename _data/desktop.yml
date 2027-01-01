@@ -1,10 +1,10 @@
 # The Shepherd Desktop page.
 # To open the download: put the version and the file's address here. The page then shows the button.
-version:
-download:
-# Guides in order. A guide with a url becomes a link, the others show as coming later.
+version: 12.4.1
+download: /downloads/ShepherdDesktop-12.4.1.mpackage
+# Guides in order. A guide with a url becomes a link, the others show as being written.
 guides:
-  - {title: Set it up, about: "Install Mudlet, add Shepherd Desktop, and go through the first setup."}
+  - {title: Set it up, url: /guides/set-up-shepherd-desktop.html, about: "Install Mudlet, add Shepherd Desktop, and go through the first setup."}
   - {title: Your first evening on a computer, about: "What each window shows, and how to move it."}
   - {title: Map and travel, about: "Walk with one click, and save the map for your phone."}
   - {title: Fights, about: "Your powers bar, warnings before a fight, and fighting in a group."}

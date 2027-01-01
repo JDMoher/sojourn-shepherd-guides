@@ -17,7 +17,7 @@ groups:
   - {title: Guides for new players, url: "/#guides", text: "From your first question to your first group.", status: open}
   - {title: Shepherd Map, url: "/map.html", text: "More than 300 places to walk through before you go there.", status: open}
   - {title: The app, url: "/join.html", text: "Play on an Android phone or tablet, and help us test it.", status: open}
-  - {title: Shepherd Desktop, url: "/desktop.html", text: "For playing on a computer. Coming later.", status: open}
+  - {title: Shepherd Desktop, url: "/desktop.html", text: "For playing on a computer, as an add-on for Mudlet. An early version you can download.", status: open}
 - name: Maps by players
   about: People have drawn this realm by hand for more than twenty years. These are the mapmakers we know of.
   items:
