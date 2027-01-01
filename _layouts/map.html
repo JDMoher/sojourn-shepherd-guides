@@ -1,0 +1,64 @@
+---
+layout: base
+---
+<header class="sea strip">
+  <a class="brand" href="{{ '/' | relative_url }}">Sojourn Shepherd</a>
+  {% include nav.html %}
+  {% include shore.svg %}
+</header>
+<main id="main" class="mapping">
+  <div class="intro">
+    <h1>{{ page.title }}</h1>
+    <p>{{ page.lead }}</p>
+  </div>
+  <section class="atlas" id="atlas" data-maps="{{ '/assets/maps' | relative_url }}" aria-label="The map">
+    <div class="places">
+      <div class="quick" role="group" aria-label="Well-known places">
+        {% for t in site.data.towns.quick %}<button type="button" data-zone="{{ t[0] }}" aria-pressed="false">{{ t[1] }}</button>
+        {% endfor %}
+      </div>
+      <div class="every"><label for="pick">All {{ site.data.zones.size }} places</label>
+      <select id="pick">
+        <optgroup label="Hometowns">{% for t in site.data.towns.home %}<option value="{{ t[0] }}">{{ t[1] | escape }}</option>{% endfor %}</optgroup>
+        <optgroup label="Every place, A to Z">{% for z in site.data.zones %}<option value="{{ z.id }}">{{ z.name | escape }}</option>{% endfor %}</optgroup>
+      </select></div>
+    </div>
+    <div class="sheet">
+      <canvas id="chart" tabindex="0" role="img" aria-label="The map. Arrow keys walk, plus and minus zoom. Everything on it is also in the panel."></canvas>
+      <div class="levels" id="levels" hidden><label for="level">Level</label><select id="level"></select></div>
+      <p class="failed" id="failed" role="alert" hidden>This map did not load. Check your connection and choose the place again.</p>
+      <div class="zoom"><button type="button" id="in" aria-label="Zoom in">+</button><button type="button" id="out" aria-label="Zoom out">&minus;</button><button type="button" id="all">Whole map</button></div>
+    </div>
+    <div class="guide">
+      <div class="search">
+        <label for="find">Where do you want to go?</label>
+        <input id="find" type="search" autocomplete="off" placeholder="Try inn, shop or guild">
+        <ul id="found"></ul>
+        <p id="none" hidden>Nothing here has that name.</p>
+      </div>
+      <div class="now">
+        <p class="small">You are here</p>
+        <h2 id="place" aria-live="polite">Opening the map</h2>
+        <p class="small" id="kind"></p>
+        <div class="ways" role="group" aria-label="Walk">
+          <button type="button" data-way="n">North</button><button type="button" data-way="w">West</button><button type="button" data-way="e">East</button><button type="button" data-way="s">South</button><button type="button" data-way="u">Up</button><button type="button" data-way="d">Down</button>
+        </div>
+      </div>
+      <div class="trip" id="trip" tabindex="-1" hidden>
+        <p class="small">Your way to</p>
+        <h2 id="goal"></h2>
+        <p id="count"></p>
+        <ol id="steps"></ol>
+        <p id="typedline">In the game you can type: <code id="typed"></code></p>
+        <div class="acts"><button type="button" class="go" id="step">Take a step</button><button type="button" id="begin">Start from there</button><button type="button" id="clear">Clear</button></div>
+      </div>
+      <div class="borders" id="borders" hidden>
+        <p class="small">Ways to other places</p>
+        <ul id="beyond"></ul>
+      </div>
+    </div>
+  </section>
+  <noscript><p class="intro">The map needs JavaScript. The guide below works without it.</p></noscript>
+  <div class="how">{{ content }}</div>
+</main>
+<script src="{{ '/assets/atlas.js' | relative_url }}" defer></script>

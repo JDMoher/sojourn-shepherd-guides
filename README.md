@@ -8,6 +8,9 @@
 3. [Your first hour](guides/first-hour.md)
 4. [Know your hero: Score, Attributes and Status](guides/know-your-hero.md)
 
+## Find your way
+- [Shepherd Map](map.md): explore every town, road and forest
+
 ## When you need a hand
 - [Common questions](guides/common-questions.md)
 
@@ -16,11 +19,10 @@
 
 ## Coming later
 - The play screen, button by button
-- The Shepherd Map
 - Party Night: playing with friends
 - Shepherd Desktop: moving on to a computer
 
 ## About
 Sojourn Shepherd is an unofficial app by Mountain Notch Studios. It is not affiliated with or endorsed by TorilMUD or Wizards of the Coast.
 
-Text and pictures © 2026 Mountain Notch Studios.
+Text and pictures © 2026 Mountain Notch Studios. The map files in `assets/maps` are from [NyyLIB](https://github.com/Nyyrazzilyss/NyyLIB) and have [their own license](assets/maps/LICENSE.txt).

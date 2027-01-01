@@ -1,0 +1,1 @@
+{"name":"The Mirar Ferry","home":1,"rooms":[["Southern Dock of the Luskan Ferry",0,3,0,"street",""],["On the River Mirar",0,2,0,"water",""],["On the Mirar Cable Ferry",2,2,0,"street",""],["Northern Dock of the Luskan Ferry",0,0,0,"street",""],["Control Cabin",1,2,0,"street",""]],"ways":[{"n":1},{"n":3,"s":0},{"w":4},{"s":1},{"e":2}],"out":[[0,"w",250,23],[3,"w",251,47]]}

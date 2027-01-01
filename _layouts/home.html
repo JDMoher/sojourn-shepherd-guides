@@ -12,7 +12,7 @@ layout: base
   <div class="scroll" role="group" aria-label="A map of the guides">
     <div class="map" id="map">
       {% include map.svg %}
-      {% for g in site.data.guides %}{% if g.x %}<button type="button" class="pin" style="left:{{ g.x | times: 100.0 | divided_by: 1360 }}%;top:{{ g.y | times: 100.0 | divided_by: 760 }}%" data-title="{{ g.title | escape }}" data-about="{{ g.about | escape }}" data-url="{{ g.url | relative_url }}">{{ g.pin | default: g.title }}</button>
+      {% for g in site.data.guides %}{% if g.x %}<button type="button" class="pin" style="left:{{ g.x | times: 100.0 | divided_by: 1360 }}%;top:{{ g.y | times: 100.0 | divided_by: 760 }}%" data-title="{{ g.title | escape }}" data-about="{{ g.about | escape }}" data-url="{{ g.url | relative_url }}"{% if g.go %} data-go="{{ g.go }}"{% endif %}>{{ g.pin | default: g.title }}</button>
       {% endif %}{% endfor %}{% for s in site.data.soon %}<span class="soon" style="left:{{ s.x | times: 100.0 | divided_by: 1360 }}%;top:{{ s.y | times: 100.0 | divided_by: 760 }}%">{{ s.name }}</span>
       {% endfor %}
     </div>
