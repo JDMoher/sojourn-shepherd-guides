@@ -1,0 +1,43 @@
+---
+layout: base
+---
+<main id="main">
+<section class="sea">
+  {% include nav.html %}
+  <div class="over">
+    <p class="brand">Sojourn Shepherd</p>
+    <h1>Find your way in.</h1>
+    <p>A modern way to play TorilMUD, a fantasy realm told in words, on your Android phone or tablet.</p>
+  </div>
+  <div class="scroll" role="group" aria-label="A map of the guides">
+    <div class="map" id="map">
+      {% include map.svg %}
+      {% for g in site.data.guides %}{% if g.x %}<button type="button" class="pin" style="left:{{ g.x | times: 100.0 | divided_by: 1360 }}%;top:{{ g.y | times: 100.0 | divided_by: 760 }}%" data-title="{{ g.title | escape }}" data-about="{{ g.about | escape }}" data-url="{{ g.url | relative_url }}">{{ g.pin | default: g.title }}</button>
+      {% endif %}{% endfor %}{% for s in site.data.soon %}<span class="soon" style="left:{{ s.x | times: 100.0 | divided_by: 1360 }}%;top:{{ s.y | times: 100.0 | divided_by: 760 }}%">{{ s.name }}</span>
+      {% endfor %}
+    </div>
+  </div>
+  {% assign first = site.data.guides.first %}<div class="card" id="card">
+    <h2>{{ first.title }}</h2>
+    <p>{{ first.about }}</p>
+    <a class="go" href="{{ first.url | relative_url }}">Read this guide</a>
+  </div>
+  <button type="button" id="motion" hidden>Pause motion</button>
+</section>
+
+<section class="band" id="guides">
+  <div>
+    <h2>You read, you choose, the Realm answers</h2>
+    <p>The game tells you where you are and which ways lead out. Most choices are buttons, and you can always type. Other people are in the same realm at the same time.</p>
+    <p>The places under mist are coming later. The app is not on Google Play yet, because we are testing it first.</p>
+  </div>
+  <div>
+    <h2>All guides</h2>
+    <ol class="route">
+      {% for g in site.data.guides %}<li><a href="{{ g.url | relative_url }}">{{ g.title }}</a><span>{{ g.about }}</span></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+</main>
+<script src="{{ '/assets/map.js' | relative_url }}" defer></script>

@@ -1,7 +1,7 @@
 # Privacy policy
 
-**App:** Sojourn Shepherd (`com.mountainnotch.sojournshepherd`)
-**Made by:** Mountain Notch Studios
+**App:** Sojourn Shepherd (`com.mountainnotch.sojournshepherd`)  
+**Made by:** Mountain Notch Studios  
 **Status:** Draft. The date goes here when the version for testers is checked against it.
 
 **In short:** we do not collect your data. Your heroes, maps and settings stay on your device. What you type in the game goes to the game's own server.
