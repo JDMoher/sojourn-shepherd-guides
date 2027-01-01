@@ -2,8 +2,12 @@
 # about: App, Website or Desktop. No internal notes, build numbers, names of testers, or security problems that are not fixed yet.
 - date: 2027-01-01
   about: Desktop
-  title: Shepherd Desktop on a Steam Deck
-  text: A new guide shows how to install Mudlet on the Deck, add Shepherd Desktop, and give every button a job.
+  title: Sojourn Steam Shepherd, for Steam Deck and Steam Machine
+  text: Two guides take you from an empty machine to your first walk, with a job for every button on the Deck and the Steam Controller.
+- date: 2027-01-01
+  about: Website
+  title: See the app in motion, and meet a well-dressed wizard
+  text: The home page now shows how the app plays. Our mascot has twelve outfits, and he dresses for the season.
 - date: 2027-01-01
   about: Desktop
   title: Shepherd Desktop is here, as an early version

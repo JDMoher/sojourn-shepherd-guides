@@ -1,6 +1,6 @@
 # Sojourn Shepherd Guides
 
-**The road is open.** Sojourn Shepherd is a modern way to play TorilMUD, a fantasy realm told in words, on your Android phone or tablet. These guides take you from "What is this?" to your first night in the Realm.
+**The road is open.** Sojourn Shepherd is a modern way to play TorilMUD, a fantasy realm told in words, on your Android phone or tablet, your computer, a Steam Deck or a Steam Machine. These guides take you from "What is this?" to your first night in the Realm.
 
 ## Start here
 1. [What is a text adventure?](guides/what-is-a-text-adventure.md)
@@ -13,6 +13,7 @@
 ## Find your way
 - [Shepherd Map](map.md): explore every town, road and forest
 - [Shepherd Desktop](desktop.md): playing on a computer
+- [Sojourn Steam Shepherd](steam.md): playing on a Steam Deck or a Steam Machine
 
 ## When you need a hand
 - [Common questions](guides/common-questions.md)
@@ -35,4 +36,4 @@
 ## About
 Sojourn Shepherd is an unofficial app by Mountain Notch Studios. It is not affiliated with or endorsed by TorilMUD or Wizards of the Coast.
 
-Text and pictures © 2026 Mountain Notch Studios. The map files in `assets/maps` are from [NyyLIB](https://github.com/Nyyrazzilyss/NyyLIB) and have [their own license](assets/maps/LICENSE.txt).
+Text and pictures © 2026–2027 Mountain Notch Studios. The map files in `assets/maps` are from [NyyLIB](https://github.com/Nyyrazzilyss/NyyLIB) and have [their own license](assets/maps/LICENSE.txt).
