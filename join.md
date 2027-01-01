@@ -7,16 +7,13 @@ permalink: /join.html
 
 Sojourn Shepherd is a modern way to play TorilMUD, a fantasy realm told in words, on your Android phone or tablet. It is free, and it has no ads.
 
-{% assign j = site.data.join %}{% if j.stage == "live" and j.install %}<p><a class="go" href="{{ j.install }}">Get it on Google Play</a></p>{% elsif j.stage == "test" and j.group and j.install %}**Do both steps with the Google account you use on your phone.**
-
-<p><a class="go" href="{{ j.group }}">1. Join the testers' group</a></p>
-<p><a class="go" href="{{ j.install }}">2. Install from Google Play</a></p>
-
-If step 2 says the app is not available, we have not added you yet. Try again later.{% else %}Testing with players starts soon, and the first group is small. Ask for a place, and we will write to you when it begins.
+{% assign j = site.data.join %}{% if j.stage == "live" and j.install %}<p><a class="go" href="{{ j.install }}">Get it on Google Play</a></p>{% else %}{% if j.invite %}The test is open, and the group is small. Ask for a place, and we will write to you with your invitation.{% else %}Testing with players starts soon, and the first group is small. Ask for a place, and we will write to you when it begins.{% endif %}
 
 <p><a class="go" href="mailto:{{ site.email }}?subject=I%20want%20to%20be%20a%20tester&amp;body=Hello%2C%0A%0AI%20would%20like%20to%20test%20Sojourn%20Shepherd.%0A%0AThe%20Google%20account%20on%20my%20Android%20device%3A%20%0AMy%20phone%20or%20tablet%3A%20%0AHave%20I%20played%20a%20text%20game%20before%3A%20%0A">Ask to be a tester</a></p>
 
-The button opens your email. If it does not, write to **{{ site.email }}** and tell us the Google account on your Android device. We use it only to invite you.{% endif %}
+The button opens your email. If it does not, write to **{{ site.email }}** and tell us the Google account on your Android device. We use it only to invite you.
+
+**Already have a place?** [Install the app](install.md).{% endif %}
 
 <div class="scan">{% include join-code.svg %}<p><strong>Reading this on a computer?</strong> Scan the code with your phone to open this page there.</p></div>
 
