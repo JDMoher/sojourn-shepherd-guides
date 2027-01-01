@@ -1,6 +1,10 @@
 # The Updates page, newest first. Add one entry at the top for each milestone players should know about.
 # about: App, Website or Desktop. No internal notes, build numbers, names of testers, or security problems that are not fixed yet.
 - date: 2027-01-01
+  about: Desktop
+  title: Shepherd Desktop is here, as an early version
+  text: Download it for Mudlet and play on your computer, with a guide that takes you through the setup.
+- date: 2027-01-01
   about: Website
   title: New guides, and a wizard to go with them
   text: How to leave the Realm safely, how to meet other players, and clearer steps for your first hour. Our mascot, the Wizard, has moved in too.

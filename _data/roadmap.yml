@@ -4,6 +4,7 @@
   items:
     - {title: A clearer main screen, text: "Your health, your foe and your next step at a glance."}
     - {title: An app that understands more, text: "It reads more of the game's own words, so it helps at the right moment."}
+    - {title: Shepherd Desktop, text: "An early version for your computer is here. We are testing it and writing its guides."}
     - {title: This website, text: "Guides, the map, and a place for your ideas."}
 - name: Next
   about: What comes after that
@@ -15,5 +16,4 @@
   about: Ideas we want to get right
   items:
     - {title: Party Night, text: "An easy way to play with friends, each at home."}
-    - {title: Shepherd Desktop, text: "A download for your computer, with its own guides."}
     - {title: Alerts with sound, text: "So you notice what matters, even when you look away."}

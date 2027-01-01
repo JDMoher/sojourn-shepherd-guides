@@ -7,9 +7,9 @@ permalink: /desktop.html
 
 The same Realm with more room around it, and a proper chair. Shepherd Desktop puts pictures, maps and buttons around the game's text on your computer.
 
-{% include screen.svg %}
+<img src="{{ '/assets/shepherd-desktop.jpg' | relative_url }}" width="1600" height="858" alt="Shepherd Desktop in Mudlet: the game's text on the left, and windows for the room, creatures, map, compass, health and powers on the right" style="width:100%;height:auto">
 
-*A drawing of the idea. The real windows look different, and you can move each one.*
+*The real windows, in a practice town we made up for testing. You can move each one.*
 
 ## What it does
 
@@ -22,9 +22,13 @@ The same Realm with more room around it, and a proper chair. Shepherd Desktop pu
 
 ## Download
 
-{% if site.data.desktop.download %}<p><a class="go" href="{{ site.data.desktop.download }}">Download Shepherd Desktop {{ site.data.desktop.version }}</a></p>{% else %}> **Built, and being tested.** We are playing with it in the real game and fixing what we find. The download button will be here next.{% endif %}
+<p><a class="go" href="{{ site.data.desktop.download | relative_url }}" download>Download Shepherd Desktop {{ site.data.desktop.version }}</a></p>
 
-**What you will need:** a computer, a free TorilMUD account, and [Mudlet](https://www.mudlet.org/download/). Mudlet is a free program for playing text games on Windows, macOS and Linux. Shepherd Desktop is an add-on for it. You can install Mudlet today.
+> **Early version.** It works in our tests, and we are still trying it in the real game. Expect a few rough edges, and [tell us](help.md) about them.
+
+**First time?** [Set up Shepherd Desktop](guides/set-up-shepherd-desktop.md) takes you through it, one step at a time.
+
+**What you will need:** a computer, a free TorilMUD account, and [Mudlet](https://www.mudlet.org/download/). Mudlet is a free program for playing text games on Windows, macOS and Linux. Shepherd Desktop is an add-on for it.
 
 ## Guides
 
