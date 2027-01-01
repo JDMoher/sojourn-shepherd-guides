@@ -26,7 +26,7 @@ The same Realm with more room around it, and a proper chair. Shepherd Desktop pu
 
 > **Early version.** It works in our tests, and we are still trying it in the real game. Expect a few rough edges, and [tell us](help.md) about them.
 
-**First time?** [Set up Shepherd Desktop](guides/set-up-shepherd-desktop.md) takes you through it, one step at a time.
+**First time?** [Set up Shepherd Desktop](guides/set-up-shepherd-desktop.md) takes you through it, one step at a time. On a Steam Deck? [Start here instead](guides/steam-deck.md).
 
 **What you will need:** a computer, a free TorilMUD account, and [Mudlet](https://www.mudlet.org/download/). Mudlet is a free program for playing text games on Windows, macOS and Linux. Shepherd Desktop is an add-on for it.
 
