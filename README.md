@@ -19,6 +19,7 @@
 - [The community](community.md): the game's own pages, and maps and tools by players
 
 - [For testers](testers.md)
+- [Terms of use](terms.md)
 - [Privacy policy](privacy.md)
 
 ## What is happening
