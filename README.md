@@ -16,6 +16,7 @@
 - [Common questions](guides/common-questions.md)
 
 - [For testers](testers.md)
+- [Terms of use](terms.md)
 - [Privacy policy](privacy.md)
 
 ## What is happening

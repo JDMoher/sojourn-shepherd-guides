@@ -30,7 +30,7 @@
     <p>Text and pictures © 2026 Mountain Notch Studios.{% if page.layout == 'map' %} Map data by NyyLIB, see Credits.{% endif %}</p>
   </div>
   <nav aria-label="More">
-    {% assign links = "Updates:/updates.html,Roadmap:/roadmap.html,Help and feedback:/help.html,Safety and support:/safety.html,Common questions:/guides/common-questions.html,Become a tester:/join.html,For testers:/testers.html,Privacy policy:/privacy.html" | split: "," %}{% for l in links %}{% assign p = l | split: ":" %}<a href="{{ p[1] | relative_url }}">{{ p[0] }}</a>
+    {% assign links = "Updates:/updates.html,Roadmap:/roadmap.html,Help and feedback:/help.html,Safety and support:/safety.html,Common questions:/guides/common-questions.html,Become a tester:/join.html,For testers:/testers.html,Terms of use:/terms.html,Privacy policy:/privacy.html" | split: "," %}{% for l in links %}{% assign p = l | split: ":" %}<a href="{{ p[1] | relative_url }}">{{ p[0] }}</a>
     {% endfor %}
   </nav>
 </footer>

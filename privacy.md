@@ -4,7 +4,7 @@
 **Made by:** Mountain Notch Studios  
 **Status:** Draft. The date goes here when the version for testers is checked against it.
 
-**In short:** we do not collect your data. Your heroes, maps and settings stay on your device. What you type in the game goes to the game's own server.
+**In short:** your heroes, maps and settings stay on your device. What you type in the game is sent to the game's own server, because that is how you play. We receive nothing unless you write to us.
 
 ## What stays on your device
 - Your game account name, and your password if you choose to save it. A saved password is encrypted.
@@ -25,7 +25,7 @@ The app has no ads, no tracking and no analytics.
 We keep your email address and the Google account you name, only to invite you and write to you about the test. Ask us, and we delete them.
 
 ## Deleting your data
-Remove a hero in the app, clear the app's storage in Android's settings, or uninstall the app. Your TorilMUD account belongs to the game. To remove it, ask the game's staff.
+Ask us to delete anything you sent us by email. Remove a hero in the app, clear the app's storage in Android's settings, or uninstall the app. Your TorilMUD account belongs to the game. To remove it, ask the game's staff.
 
 ## Children
 The app is not made for children under 13. It shows live chat from other players.
