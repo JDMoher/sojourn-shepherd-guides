@@ -99,4 +99,10 @@ th,td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:
 @media(max-width:620px){.mapping{padding-inline:12px}#pick,.every{width:100%}}
 .screen{display:block;width:100%;height:auto;margin:1.4em 0 .6em}
 .reading .go{color:#fff}
-@media(max-width:620px){.nav a[href$="privacy.html"]{display:none}}
+.nav .join{background:var(--red)}.nav .join:hover{background:#7e2415;color:#fff}
+.latest{font-size:17px}.band .go{margin:4px 0}
+.when{color:#4a5f50;font-size:17px;margin:-.2em 0 .5em}.when span{background:#dfe9bd;color:var(--ink);border-radius:5px;padding:2px 9px;margin-left:8px}
+.scan{display:flex;align-items:center;gap:22px;margin:2em 0;padding:18px;background:#dcefe9;border-radius:12px}.scan svg{flex:none;width:140px;height:140px;background:#fff;border-radius:8px}.scan p{margin:0}
+.foot nav{grid-template-columns:repeat(2,auto);column-gap:34px}
+@media(max-width:620px){.scan{display:none}}
+@media(max-width:620px){.sea .nav{gap:6px}.sea .nav a{padding:0 9px;font-size:17px}}

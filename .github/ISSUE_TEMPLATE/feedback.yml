@@ -14,7 +14,7 @@ body:
     id: kind
     attributes:
       label: What kind of note is this?
-      options: [Something I liked, Something confused me, Something is broken, Something I missed]
+      options: [Something I liked, Something confused me, Something is broken, Something I missed, An idea]
     validations: {required: true}
   - type: textarea
     id: what

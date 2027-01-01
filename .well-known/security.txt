@@ -1,0 +1,9 @@
+---
+layout: null
+permalink: /.well-known/security.txt
+---
+Contact: mailto:{{ site.email }}
+Expires: 2027-12-31T00:00:00Z
+Policy: {{ site.url }}/safety.html
+Canonical: {{ site.url }}/.well-known/security.txt
+Preferred-Languages: en

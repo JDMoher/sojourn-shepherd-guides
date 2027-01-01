@@ -1,0 +1,7 @@
+# The Join page, where the QR code leads. Change `stage` when things change. The code and the address stay the same.
+# ask: people write to ask for a place.
+# test: fill in `group` (the testers' Google Group) and `install` (the link from Play Console).
+# live: fill in `install` with the address in the store.
+stage: ask
+group:
+install:

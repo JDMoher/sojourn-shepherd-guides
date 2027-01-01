@@ -21,6 +21,9 @@ You can choose not to save your password. It is then kept only until you disconn
 
 The app has no ads, no tracking and no analytics.
 
+## If you ask to be a tester
+We keep your email address and the Google account you name, only to invite you and write to you about the test. Ask us, and we delete them.
+
 ## Deleting your data
 Remove a hero in the app, clear the app's storage in Android's settings, or uninstall the app. Your TorilMUD account belongs to the game. To remove it, ask the game's staff.
 
@@ -28,4 +31,4 @@ Remove a hero in the app, clear the app's storage in Android's settings, or unin
 The app is not made for children under 13. It shows live chat from other players.
 
 ## Questions
-Write to Studio@MountainRoadLearning.com.
+Write to [{{ site.email }}](mailto:{{ site.email }}).
