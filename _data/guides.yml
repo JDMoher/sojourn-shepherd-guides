@@ -1,16 +1,19 @@
 # The guides, in order. A guide with a place (x, y on the map, in its own units) is a stop on the home page's map.
 - title: What is a text adventure?
+  short: Start here
   url: /guides/what-is-a-text-adventure.html
   about: A fantasy novel that waits for your next move.
   x: 568
   y: 622
 - title: Your account and your first hero
+  short: First hero
   pin: Account and first hero
   url: /guides/account-and-first-hero.html
   about: Make a free account, then choose who you will be.
   x: 690
   y: 446
 - title: Your first hour
+  short: First hour
   url: /guides/first-hour.html
   about: Where to go, what to read, and your first fight.
   x: 905
@@ -22,6 +25,7 @@
   url: /guides/meet-other-players.html
   about: Who hears you, and how to play as a group.
 - title: Know your hero
+  short: Your hero
   url: /guides/know-your-hero.html
   about: Score, Attributes and Status in plain words.
   x: 1100
@@ -30,12 +34,14 @@
   url: /guides/common-questions.html
   about: Names, money, lost connections and friends.
 - title: Shepherd Map
+  short: Map
   url: /map.html
   about: Explore every town, road and forest, and find your way.
   go: Open the map
   x: 1186
   y: 222
 - title: Shepherd Desktop
+  short: Desktop
   url: /desktop.html
   about: The bigger table, for playing on a computer.
   go: See Shepherd Desktop

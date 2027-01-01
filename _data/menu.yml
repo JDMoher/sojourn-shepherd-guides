@@ -1,0 +1,23 @@
+# The phone menu and the bottom of every page. Add a page here once, and it shows in both.
+- name: Play
+  pages:
+  - [All guides, "/#guides"]
+  - [Shepherd Map, /map.html]
+  - [Shepherd Desktop, /desktop.html]
+  - [Common questions, /guides/common-questions.html]
+- name: Community
+  pages:
+  - ["Game pages, maps and tools", /community.html]
+  - [Meet other players, /guides/meet-other-players.html]
+  - [Updates, /updates.html]
+  - [Roadmap, /roadmap.html]
+- name: Take part
+  pages:
+  - [Become a tester, /join.html]
+  - [Install the app, /install.html]
+  - [For testers, /testers.html]
+- name: Help
+  pages:
+  - [Help and feedback, /help.html]
+  - [Safety and support, /safety.html]
+  - [Privacy policy, /privacy.html]

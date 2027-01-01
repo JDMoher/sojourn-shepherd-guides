@@ -1,0 +1,2 @@
+{% for g in site.data.menu %}<div><p>{{ g.name }}</p>{% for p in g.pages %}<a href="{{ p[1] | relative_url }}"{% if p[1] == page.url %} aria-current="page"{% endif %}>{{ p[0] }}</a>{% endfor %}</div>
+{% endfor %}

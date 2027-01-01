@@ -12,7 +12,7 @@ layout: base
   <div class="scroll" role="group" aria-label="A map of the guides">
     <div class="map" id="map">
       {% include map.svg %}
-      {% for g in site.data.guides %}{% if g.x %}<button type="button" class="pin" style="left:{{ g.x | times: 100.0 | divided_by: 1360 }}%;top:{{ g.y | times: 100.0 | divided_by: 760 }}%" data-title="{{ g.title | escape }}" data-about="{{ g.about | escape }}" data-url="{{ g.url | relative_url }}"{% if g.go %} data-go="{{ g.go }}"{% endif %}>{{ g.pin | default: g.title }}</button>
+      {% for g in site.data.guides %}{% if g.x %}<a class="pin" href="{{ g.url | relative_url }}" style="left:{{ g.x | times: 100.0 | divided_by: 1360 }}%;top:{{ g.y | times: 100.0 | divided_by: 760 }}%" data-title="{{ g.title | escape }}" data-about="{{ g.about | escape }}"{% if g.go %} data-go="{{ g.go }}"{% endif %}><span class="long">{{ g.pin | default: g.title }}</span><span class="short">{{ g.short | default: g.title }}</span></a>
       {% endif %}{% endfor %}{% for s in site.data.soon %}<span class="soon" style="left:{{ s.x | times: 100.0 | divided_by: 1360 }}%;top:{{ s.y | times: 100.0 | divided_by: 760 }}%">{{ s.name }}</span>
       {% endfor %}
     </div>
@@ -40,6 +40,8 @@ layout: base
       {% for g in site.data.guides %}<li><a href="{{ g.url | relative_url }}">{{ g.title }}</a><span>{{ g.about }}</span></li>
       {% endfor %}
     </ol>
+    <h2 class="also">From the community</h2>
+    <p>Players have been drawing maps and sharing what they know since the nineties. <a href="{{ '/community.html' | relative_url }}">See the game's own pages, maps and tools</a>.</p>
   </div>
 </section>
 </main>
